@@ -1,0 +1,49 @@
+[project]
+name = "npc-mom-router"
+version = "0.1.0"
+description = "Plug-and-play Mixture-of-Models router. Route cheap requests to cheap models, expensive ones to specialists, track real cost savings."
+authors = [{name = "Rama Krishna Bachu", email = "ram@bottensor.xyz"}]
+license = "Apache-2.0"
+requires-python = ">=3.10"
+readme = "README.md"
+keywords = ["llm", "inference", "routing", "mixture-of-models", "vllm", "openai", "anthropic"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "httpx>=0.27",
+    "pydantic>=2.0",
+    "openai>=1.40",
+    "anthropic>=0.40",
+]
+
+[project.urls]
+Homepage = "https://github.com/ramankrishna/npc-mom-router"
+Repository = "https://github.com/ramankrishna/npc-mom-router"
+Issues = "https://github.com/ramankrishna/npc-mom-router/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "ruff>=0.6", "respx>=0.21"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/npc_mom_router"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
