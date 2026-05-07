@@ -1,0 +1,8002 @@
+[
+  {
+    "timestamp": "2026-05-07T14:11:38.216153",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 260,
+    "output_tokens": 64,
+    "usd": 1.812e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:11:40.972372",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 274,
+    "usd": 2.4220000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:11:43.032084",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 337,
+    "usd": 2.921e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:11:44.690832",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 183,
+    "output_tokens": 57,
+    "usd": 1.3710000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:11:46.466822",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 243,
+    "output_tokens": 150,
+    "usd": 2.415e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:11:54.695083",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 36,
+    "output_tokens": 223,
+    "usd": 0.003453
+  },
+  {
+    "timestamp": "2026-05-07T14:11:56.579681",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 71,
+    "output_tokens": 174,
+    "usd": 1.747e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:11:58.132727",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 150,
+    "output_tokens": 17,
+    "usd": 8.86e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:12:00.941580",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 887,
+    "output_tokens": 457,
+    "usd": 8.091000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:02.703686",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 63,
+    "usd": 7.19e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:12:04.777996",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 66,
+    "output_tokens": 301,
+    "usd": 2.7380000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:08.558014",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 73,
+    "output_tokens": 103,
+    "usd": 1.1890000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:10.769008",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 541,
+    "usd": 4.538e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:13.778170",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 451,
+    "output_tokens": 130,
+    "usd": 3.295e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:15.686621",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 40,
+    "output_tokens": 304,
+    "usd": 2.6320000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:28.889452",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 123,
+    "output_tokens": 409,
+    "usd": 0.006504
+  },
+  {
+    "timestamp": "2026-05-07T14:12:31.144807",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 219,
+    "output_tokens": 163,
+    "usd": 2.3990000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:33.492339",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 161,
+    "output_tokens": 139,
+    "usd": 1.917e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:36.384616",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 81,
+    "output_tokens": 775,
+    "usd": 6.605e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:40.058416",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 245,
+    "output_tokens": 582,
+    "usd": 5.881e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:51.006091",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 35,
+    "output_tokens": 344,
+    "usd": 0.005265
+  },
+  {
+    "timestamp": "2026-05-07T14:12:53.062603",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 59,
+    "usd": 7.370000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:12:54.801574",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 121,
+    "output_tokens": 43,
+    "usd": 9.49e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:12:56.954890",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 74,
+    "output_tokens": 158,
+    "usd": 1.6340000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:12:59.923027",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 89,
+    "output_tokens": 496,
+    "usd": 4.413e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:13:02.867464",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 135,
+    "output_tokens": 578,
+    "usd": 5.2990000000000006e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:13:05.511180",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 957,
+    "output_tokens": 164,
+    "usd": 6.097000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:13:07.305204",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 97,
+    "output_tokens": 197,
+    "usd": 2.0609999999999997e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:13:09.926597",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 119,
+    "usd": 1.167e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:13:16.149419",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 466,
+    "output_tokens": 67,
+    "usd": 2.866e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:13:17.785450",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 68,
+    "usd": 7.89e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:13:21.026949",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 369,
+    "output_tokens": 175,
+    "usd": 3.2449999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:13:32.595691",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 29,
+    "output_tokens": 343,
+    "usd": 0.0052320000000000005
+  },
+  {
+    "timestamp": "2026-05-07T14:13:35.358033",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 728,
+    "usd": 6.039e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:13:48.157098",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 117,
+    "output_tokens": 340,
+    "usd": 0.005451
+  },
+  {
+    "timestamp": "2026-05-07T14:13:58.816218",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 48,
+    "output_tokens": 333,
+    "usd": 0.005139
+  },
+  {
+    "timestamp": "2026-05-07T14:14:01.278979",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 543,
+    "usd": 4.5839999999999995e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:14:03.590134",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 384,
+    "usd": 3.337e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:14:06.104503",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 59,
+    "output_tokens": 620,
+    "usd": 5.255e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:14:07.780730",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 276,
+    "output_tokens": 69,
+    "usd": 1.932e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:14:10.251179",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 59,
+    "output_tokens": 70,
+    "usd": 8.550000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:14:23.381883",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 37,
+    "output_tokens": 1024,
+    "usd": 0.015471
+  },
+  {
+    "timestamp": "2026-05-07T14:14:26.093085",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 408,
+    "output_tokens": 165,
+    "usd": 3.3600000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:14:28.362480",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 230,
+    "output_tokens": 22,
+    "usd": 1.326e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:14:30.959430",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 95,
+    "output_tokens": 344,
+    "usd": 3.227e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:14:43.273345",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 166,
+    "output_tokens": 758,
+    "usd": 0.011868
+  },
+  {
+    "timestamp": "2026-05-07T14:14:45.397969",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 352,
+    "usd": 3.116e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:14:47.231292",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 530,
+    "output_tokens": 165,
+    "usd": 3.97e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:14:48.568958",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 216,
+    "output_tokens": 12,
+    "usd": 1.176e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:15:00.965287",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 94,
+    "output_tokens": 287,
+    "usd": 0.004587
+  },
+  {
+    "timestamp": "2026-05-07T14:15:03.044809",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 213,
+    "output_tokens": 222,
+    "usd": 2.841e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:15:05.065884",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 360,
+    "usd": 3.105e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:15:11.895353",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 506,
+    "usd": 4.278000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:15:23.473881",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 31,
+    "output_tokens": 605,
+    "usd": 0.009167999999999999
+  },
+  {
+    "timestamp": "2026-05-07T14:15:25.236306",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 64,
+    "usd": 7.42e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:15:27.746322",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 78,
+    "output_tokens": 268,
+    "usd": 2.534e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:15:31.191632",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 155,
+    "output_tokens": 20,
+    "usd": 9.35e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:15:33.320362",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 144,
+    "output_tokens": 60,
+    "usd": 1.2e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:15:39.770834",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1126,
+    "output_tokens": 88,
+    "usd": 6.334e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:15:41.785783",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 108,
+    "output_tokens": 269,
+    "usd": 2.692e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:15:45.712590",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 176,
+    "usd": 1.6380000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:15:47.860891",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 17,
+    "usd": 3.61e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:15:57.110364",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 37,
+    "output_tokens": 203,
+    "usd": 0.003156
+  },
+  {
+    "timestamp": "2026-05-07T14:15:58.783023",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 210,
+    "usd": 1.93e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:00.728421",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 206,
+    "output_tokens": 247,
+    "usd": 3.006e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:03.464394",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 121,
+    "output_tokens": 473,
+    "usd": 4.389e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:05.577770",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 61,
+    "output_tokens": 131,
+    "usd": 1.3530000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:07.144893",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 184,
+    "usd": 1.687e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:08.677135",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 146,
+    "output_tokens": 27,
+    "usd": 9.460000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:16:11.778561",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 135,
+    "output_tokens": 244,
+    "usd": 2.6269999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:16.397241",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 270,
+    "output_tokens": 48,
+    "usd": 1.734e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:20.097792",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 516,
+    "output_tokens": 24,
+    "usd": 2.772e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:23.390181",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 58,
+    "output_tokens": 492,
+    "usd": 4.2260000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:28.329407",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 92,
+    "output_tokens": 37,
+    "usd": 7.5600000000000005e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:16:39.985352",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 65,
+    "output_tokens": 337,
+    "usd": 0.0052499999999999995
+  },
+  {
+    "timestamp": "2026-05-07T14:16:42.749646",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 68,
+    "output_tokens": 503,
+    "usd": 4.364e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:44.728435",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 266,
+    "output_tokens": 77,
+    "usd": 1.946e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:47.074636",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 249,
+    "output_tokens": 222,
+    "usd": 3.0210000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:49.433628",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 344,
+    "output_tokens": 450,
+    "usd": 5.32e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:51.317110",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 61,
+    "output_tokens": 51,
+    "usd": 7.13e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:16:53.688259",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 57,
+    "output_tokens": 429,
+    "usd": 3.7170000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:57.587828",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 55,
+    "output_tokens": 156,
+    "usd": 1.5230000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:16:59.896007",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 95,
+    "output_tokens": 161,
+    "usd": 1.763e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:02.179885",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 182,
+    "output_tokens": 247,
+    "usd": 2.8859999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:10.914523",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 323,
+    "output_tokens": 269,
+    "usd": 3.7670000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:13.066556",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 146,
+    "output_tokens": 169,
+    "usd": 2.082e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:15.405085",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 73,
+    "output_tokens": 233,
+    "usd": 2.2290000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:18.182840",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 51,
+    "output_tokens": 438,
+    "usd": 3.759e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:22.484260",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 383,
+    "usd": 3.3339999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:29.447055",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 339,
+    "output_tokens": 158,
+    "usd": 2.959e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:31.593390",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 278,
+    "output_tokens": 95,
+    "usd": 2.15e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:34.458464",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 116,
+    "output_tokens": 65,
+    "usd": 1.1e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:36.784223",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 124,
+    "output_tokens": 45,
+    "usd": 9.800000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:17:38.897294",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 371,
+    "output_tokens": 97,
+    "usd": 2.631e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:40.765455",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 170,
+    "output_tokens": 49,
+    "usd": 1.242e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:17:54.814423",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 694,
+    "output_tokens": 74,
+    "usd": 4.062e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:18:07.120722",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 26,
+    "output_tokens": 368,
+    "usd": 0.005598
+  },
+  {
+    "timestamp": "2026-05-07T14:18:20.032476",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 42,
+    "output_tokens": 369,
+    "usd": 0.005661
+  },
+  {
+    "timestamp": "2026-05-07T14:18:21.633086",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 27,
+    "usd": 5.16e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:18:23.909294",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 162,
+    "output_tokens": 128,
+    "usd": 1.834e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:18:26.318002",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 325,
+    "output_tokens": 495,
+    "usd": 5.585e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:18:40.818859",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 79,
+    "output_tokens": 1024,
+    "usd": 0.015597
+  },
+  {
+    "timestamp": "2026-05-07T14:18:43.182928",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 135,
+    "output_tokens": 345,
+    "usd": 3.435e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:18:45.415352",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 70,
+    "output_tokens": 243,
+    "usd": 2.294e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:18:47.678849",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 147,
+    "output_tokens": 306,
+    "usd": 3.183e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:19:06.009363",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 82,
+    "output_tokens": 581,
+    "usd": 0.008961
+  },
+  {
+    "timestamp": "2026-05-07T14:19:09.104793",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 64,
+    "output_tokens": 410,
+    "usd": 3.6e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:19:11.231320",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 85,
+    "output_tokens": 272,
+    "usd": 2.6010000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:19:13.552458",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 117,
+    "output_tokens": 138,
+    "usd": 1.6890000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:19:15.864250",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 595,
+    "output_tokens": 363,
+    "usd": 5.879e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:19:18.091974",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 302,
+    "output_tokens": 253,
+    "usd": 3.5340000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:19:20.720719",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 569,
+    "usd": 4.7770000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:19:35.567355",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 362,
+    "output_tokens": 379,
+    "usd": 0.006771
+  },
+  {
+    "timestamp": "2026-05-07T14:19:38.443520",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 78,
+    "output_tokens": 533,
+    "usd": 4.654e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:19:41.849210",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 82,
+    "output_tokens": 559,
+    "usd": 4.882e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:19:44.520826",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 67,
+    "output_tokens": 82,
+    "usd": 9.910000000000002e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:19:46.521958",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 292,
+    "usd": 2.546e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:19:58.028210",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 31,
+    "output_tokens": 297,
+    "usd": 0.004548
+  },
+  {
+    "timestamp": "2026-05-07T14:19:59.872900",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 260,
+    "usd": 2.32e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:03.117154",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 66,
+    "output_tokens": 446,
+    "usd": 3.8979999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:05.098989",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 260,
+    "usd": 2.3e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:07.599789",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 114,
+    "output_tokens": 458,
+    "usd": 4.2340000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:09.772370",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 304,
+    "output_tokens": 122,
+    "usd": 2.496e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:11.342302",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 144,
+    "output_tokens": 59,
+    "usd": 1.1920000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:13.159096",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 475,
+    "output_tokens": 126,
+    "usd": 3.383e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:16.465869",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 179,
+    "output_tokens": 150,
+    "usd": 2.095e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:19.643204",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 76,
+    "output_tokens": 314,
+    "usd": 2.892e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:23.264605",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 77,
+    "usd": 8.46e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:20:25.072925",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 161,
+    "output_tokens": 237,
+    "usd": 2.701e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:27.574616",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 128,
+    "output_tokens": 38,
+    "usd": 9.440000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:20:31.729434",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 496,
+    "usd": 4.233e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:38.195994",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 475,
+    "output_tokens": 112,
+    "usd": 3.2710000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:41.139340",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 182,
+    "output_tokens": 113,
+    "usd": 1.814e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:47.584544",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 571,
+    "output_tokens": 410,
+    "usd": 6.135e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:49.739423",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 253,
+    "usd": 2.2340000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:20:56.432481",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 169,
+    "output_tokens": 19,
+    "usd": 9.970000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:21:00.623454",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 736,
+    "usd": 6.128000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:21:06.906614",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 203,
+    "output_tokens": 176,
+    "usd": 2.4230000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:21:18.311164",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 838,
+    "output_tokens": 560,
+    "usd": 8.670000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:21:25.083523",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 163,
+    "output_tokens": 57,
+    "usd": 1.271e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:21:27.039392",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 57,
+    "output_tokens": 74,
+    "usd": 8.77e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:21:28.754632",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 327,
+    "output_tokens": 35,
+    "usd": 1.915e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:21:33.936652",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 28,
+    "output_tokens": 65,
+    "usd": 0.001059
+  },
+  {
+    "timestamp": "2026-05-07T14:21:35.658594",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 391,
+    "output_tokens": 62,
+    "usd": 2.451e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:21:38.791449",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 64,
+    "output_tokens": 475,
+    "usd": 4.1200000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:21:40.839643",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 87,
+    "output_tokens": 162,
+    "usd": 1.7310000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:21:48.547367",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 529,
+    "output_tokens": 771,
+    "usd": 8.813000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:01.731242",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 54,
+    "output_tokens": 427,
+    "usd": 0.006567
+  },
+  {
+    "timestamp": "2026-05-07T14:22:03.487441",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 127,
+    "output_tokens": 80,
+    "usd": 1.2750000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:05.067741",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 111,
+    "output_tokens": 35,
+    "usd": 8.350000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:22:07.586655",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 592,
+    "output_tokens": 33,
+    "usd": 3.224e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:10.740720",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 353,
+    "output_tokens": 140,
+    "usd": 2.8850000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:13.401773",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 78,
+    "output_tokens": 352,
+    "usd": 3.206e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:21.083360",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 376,
+    "output_tokens": 433,
+    "usd": 5.344e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:22.721696",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 148,
+    "usd": 1.394e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:24.564604",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 119,
+    "usd": 1.202e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:26.523410",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 104,
+    "output_tokens": 21,
+    "usd": 6.88e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:22:28.558342",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 116,
+    "output_tokens": 255,
+    "usd": 2.62e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:32.756921",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 64,
+    "output_tokens": 928,
+    "usd": 7.743999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:42.280458",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 87,
+    "output_tokens": 325,
+    "usd": 3.035e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:46.378220",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 335,
+    "output_tokens": 173,
+    "usd": 3.0590000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:22:48.977343",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 186,
+    "usd": 1.6930000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:02.759753",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 34,
+    "output_tokens": 378,
+    "usd": 0.005771999999999999
+  },
+  {
+    "timestamp": "2026-05-07T14:23:04.104614",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 70,
+    "output_tokens": 9,
+    "usd": 4.22e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:23:06.346030",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 87,
+    "output_tokens": 230,
+    "usd": 2.2750000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:08.186950",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 287,
+    "output_tokens": 149,
+    "usd": 2.627e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:10.740636",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 70,
+    "output_tokens": 470,
+    "usd": 4.1099999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:24.572158",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 65,
+    "output_tokens": 366,
+    "usd": 0.005685
+  },
+  {
+    "timestamp": "2026-05-07T14:23:35.763938",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 49,
+    "output_tokens": 346,
+    "usd": 0.005337
+  },
+  {
+    "timestamp": "2026-05-07T14:23:37.657192",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 638,
+    "output_tokens": 107,
+    "usd": 4.046e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:40.302205",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 493,
+    "usd": 4.213999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:43.467803",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 554,
+    "usd": 4.6970000000000006e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:46.298562",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 84,
+    "output_tokens": 73,
+    "usd": 1.004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:49.386374",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 181,
+    "output_tokens": 149,
+    "usd": 2.097e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:52.316924",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 445,
+    "output_tokens": 421,
+    "usd": 5.593e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:54.302573",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 185,
+    "output_tokens": 90,
+    "usd": 1.645e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:23:55.802592",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 113,
+    "output_tokens": 35,
+    "usd": 8.45e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:23:58.553671",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 93,
+    "output_tokens": 494,
+    "usd": 4.417e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:00.906454",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 215,
+    "output_tokens": 103,
+    "usd": 1.899e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:02.552872",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 451,
+    "output_tokens": 21,
+    "usd": 2.423e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:05.019710",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 574,
+    "usd": 4.862e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:10.149861",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 739,
+    "output_tokens": 104,
+    "usd": 4.5270000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:11.675606",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 165,
+    "output_tokens": 19,
+    "usd": 9.770000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:24:14.217480",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 80,
+    "output_tokens": 732,
+    "usd": 6.256e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:23.235913",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 220,
+    "output_tokens": 60,
+    "usd": 1.5799999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:25.297619",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 221,
+    "output_tokens": 255,
+    "usd": 3.1450000000000006e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:28.423653",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 119,
+    "output_tokens": 122,
+    "usd": 1.571e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:30.209042",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 95,
+    "usd": 9.700000000000002e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:24:33.054632",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 729,
+    "usd": 6.082e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:41.167763",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 199,
+    "usd": 1.817e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:43.914652",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 154,
+    "output_tokens": 457,
+    "usd": 4.426e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:51.602122",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 182,
+    "output_tokens": 29,
+    "usd": 1.1419999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:24:55.299340",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 352,
+    "output_tokens": 298,
+    "usd": 4.1439999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:10.352060",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 112,
+    "output_tokens": 416,
+    "usd": 0.006576
+  },
+  {
+    "timestamp": "2026-05-07T14:25:19.669649",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 104,
+    "output_tokens": 407,
+    "usd": 0.006417
+  },
+  {
+    "timestamp": "2026-05-07T14:25:21.250693",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 45,
+    "usd": 5.85e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:25:23.770797",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 403,
+    "usd": 3.494e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:25.688220",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 90,
+    "output_tokens": 216,
+    "usd": 2.178e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:29.091648",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 134,
+    "output_tokens": 365,
+    "usd": 3.59e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:31.960816",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 96,
+    "output_tokens": 381,
+    "usd": 3.528e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:33.802911",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 352,
+    "output_tokens": 76,
+    "usd": 2.368e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:36.053409",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 61,
+    "output_tokens": 310,
+    "usd": 2.785e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:37.850514",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 104,
+    "output_tokens": 183,
+    "usd": 1.984e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:39.925925",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 310,
+    "output_tokens": 150,
+    "usd": 2.75e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:42.914355",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 66,
+    "output_tokens": 223,
+    "usd": 2.1139999999999997e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:45.373541",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 293,
+    "output_tokens": 354,
+    "usd": 4.2970000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:47.076804",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 125,
+    "output_tokens": 73,
+    "usd": 1.2090000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:48.696731",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 76,
+    "output_tokens": 56,
+    "usd": 8.28e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:25:50.861607",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 330,
+    "usd": 2.9400000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:53.052000",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 97,
+    "output_tokens": 39,
+    "usd": 7.97e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:25:55.203783",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 125,
+    "output_tokens": 229,
+    "usd": 2.457e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:25:56.701964",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 17,
+    "usd": 3.61e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:25:58.543281",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 219,
+    "output_tokens": 209,
+    "usd": 2.767e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:00.297013",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 177,
+    "output_tokens": 71,
+    "usd": 1.453e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:02.739220",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 78,
+    "output_tokens": 646,
+    "usd": 5.558e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:09.130543",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 372,
+    "usd": 3.211e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:12.715477",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 68,
+    "output_tokens": 108,
+    "usd": 1.204e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:24.262087",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 34,
+    "output_tokens": 359,
+    "usd": 0.005487
+  },
+  {
+    "timestamp": "2026-05-07T14:26:26.590780",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 214,
+    "output_tokens": 303,
+    "usd": 3.494e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:28.894673",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 183,
+    "output_tokens": 113,
+    "usd": 1.819e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:31.044511",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 93,
+    "output_tokens": 162,
+    "usd": 1.7610000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:33.808400",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 391,
+    "output_tokens": 249,
+    "usd": 3.947e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:35.568444",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 94,
+    "usd": 9.67e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:26:37.445120",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 102,
+    "usd": 1.081e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:39.953732",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 56,
+    "output_tokens": 240,
+    "usd": 2.2e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:41.873828",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 113,
+    "output_tokens": 105,
+    "usd": 1.4050000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:44.067465",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 319,
+    "usd": 2.777e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:46.609646",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 188,
+    "output_tokens": 382,
+    "usd": 3.9960000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:48.543127",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 350,
+    "usd": 3.02e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:56.952238",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 391,
+    "output_tokens": 409,
+    "usd": 5.227e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:26:59.101904",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 67,
+    "output_tokens": 140,
+    "usd": 1.4550000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:06.107312",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 301,
+    "output_tokens": 144,
+    "usd": 2.6569999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:08.309803",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 398,
+    "usd": 3.409e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:12.516802",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 73,
+    "output_tokens": 451,
+    "usd": 3.973e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:16.816360",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 70,
+    "output_tokens": 210,
+    "usd": 2.0300000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:20.094323",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 183,
+    "usd": 1.734e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:21.886949",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 137,
+    "usd": 1.336e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:27.090880",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 109,
+    "output_tokens": 75,
+    "usd": 1.145e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:39.961985",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 101,
+    "output_tokens": 110,
+    "usd": 1.3850000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:42.311011",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 74,
+    "output_tokens": 164,
+    "usd": 1.682e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:44.441103",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 288,
+    "usd": 2.604e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:57.165757",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 417,
+    "usd": 3.581e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:27:59.489887",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 110,
+    "output_tokens": 392,
+    "usd": 3.6859999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:28:12.114976",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 152,
+    "output_tokens": 368,
+    "usd": 0.0059759999999999995
+  },
+  {
+    "timestamp": "2026-05-07T14:28:24.505401",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 26,
+    "output_tokens": 298,
+    "usd": 0.004548
+  },
+  {
+    "timestamp": "2026-05-07T14:28:27.474854",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 198,
+    "output_tokens": 82,
+    "usd": 1.646e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:28:29.657501",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 75,
+    "usd": 8.3e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:28:31.611722",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 117,
+    "output_tokens": 105,
+    "usd": 1.425e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:28:34.438501",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 66,
+    "output_tokens": 553,
+    "usd": 4.754e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:28:36.486457",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 378,
+    "usd": 3.274e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:28:38.401475",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 35,
+    "usd": 5e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:28:42.773761",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1415,
+    "output_tokens": 223,
+    "usd": 8.858999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:28:44.059258",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 21,
+    "usd": 3.88e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:29:00.550986",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 36,
+    "output_tokens": 426,
+    "usd": 0.0064979999999999994
+  },
+  {
+    "timestamp": "2026-05-07T14:29:02.598781",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 201,
+    "output_tokens": 66,
+    "usd": 1.533e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:05.669219",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 309,
+    "output_tokens": 105,
+    "usd": 2.385e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:08.529190",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 496,
+    "output_tokens": 125,
+    "usd": 3.48e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:10.274891",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 167,
+    "output_tokens": 58,
+    "usd": 1.299e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:20.927825",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 53,
+    "output_tokens": 283,
+    "usd": 0.004404
+  },
+  {
+    "timestamp": "2026-05-07T14:29:23.386672",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 176,
+    "usd": 1.708e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:25.105391",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 328,
+    "output_tokens": 125,
+    "usd": 2.6400000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:26.866137",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 281,
+    "output_tokens": 96,
+    "usd": 2.173e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:28.985472",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 366,
+    "output_tokens": 237,
+    "usd": 3.7260000000000006e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:32.956815",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 292,
+    "output_tokens": 94,
+    "usd": 2.212e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:35.200950",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 185,
+    "output_tokens": 138,
+    "usd": 2.029e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:37.336399",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 52,
+    "output_tokens": 218,
+    "usd": 2.004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:39.769726",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 163,
+    "output_tokens": 231,
+    "usd": 2.663e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:41.616278",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 136,
+    "usd": 1.3130000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:44.299022",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 101,
+    "output_tokens": 317,
+    "usd": 3.041e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:46.116769",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 250,
+    "output_tokens": 74,
+    "usd": 1.842e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:48.575751",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 77,
+    "output_tokens": 577,
+    "usd": 5.0010000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:50.520976",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 83,
+    "output_tokens": 90,
+    "usd": 1.1350000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:29:53.618172",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 372,
+    "output_tokens": 28,
+    "usd": 2.084e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:02.406658",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 817,
+    "output_tokens": 266,
+    "usd": 6.213e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:04.217968",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 128,
+    "usd": 1.254e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:06.985482",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 117,
+    "output_tokens": 117,
+    "usd": 1.5210000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:12.489918",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 460,
+    "output_tokens": 578,
+    "usd": 6.924000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:25.745273",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 632,
+    "output_tokens": 306,
+    "usd": 5.6080000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:33.870072",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 486,
+    "output_tokens": 71,
+    "usd": 2.998e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:36.091265",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 349,
+    "output_tokens": 128,
+    "usd": 2.769e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:38.110735",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 93,
+    "output_tokens": 145,
+    "usd": 1.625e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:40.393020",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 66,
+    "output_tokens": 350,
+    "usd": 3.13e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:46.280990",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 164,
+    "output_tokens": 185,
+    "usd": 2.3000000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:52.271558",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 377,
+    "output_tokens": 117,
+    "usd": 2.8210000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:30:54.831422",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 76,
+    "output_tokens": 477,
+    "usd": 4.196e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:31:00.361231",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 163,
+    "output_tokens": 448,
+    "usd": 4.3990000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:31:03.125878",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 119,
+    "output_tokens": 486,
+    "usd": 4.483e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:31:10.947058",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 767,
+    "usd": 6.436e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:31:21.254888",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 169,
+    "output_tokens": 160,
+    "usd": 2.125e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:31:53.202594",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 305,
+    "output_tokens": 1024,
+    "usd": 0.016275
+  },
+  {
+    "timestamp": "2026-05-07T14:31:55.351886",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 39,
+    "output_tokens": 434,
+    "usd": 3.667e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:06.204586",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 226,
+    "output_tokens": 318,
+    "usd": 0.005448
+  },
+  {
+    "timestamp": "2026-05-07T14:32:07.782914",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 326,
+    "output_tokens": 39,
+    "usd": 1.942e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:09.992410",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 294,
+    "output_tokens": 145,
+    "usd": 2.6300000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:12.450931",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 59,
+    "output_tokens": 385,
+    "usd": 3.375e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:26.744934",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 43,
+    "output_tokens": 658,
+    "usd": 0.009999000000000001
+  },
+  {
+    "timestamp": "2026-05-07T14:32:28.995005",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 66,
+    "output_tokens": 446,
+    "usd": 3.8979999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:30.849108",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 262,
+    "output_tokens": 186,
+    "usd": 2.7980000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:32.828503",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 362,
+    "usd": 3.166e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:44.914010",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 26,
+    "output_tokens": 239,
+    "usd": 0.003663
+  },
+  {
+    "timestamp": "2026-05-07T14:32:46.944446",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 225,
+    "output_tokens": 39,
+    "usd": 1.4370000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:49.212882",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 376,
+    "usd": 3.258e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:51.565210",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 336,
+    "usd": 2.923e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:53.781675",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 904,
+    "output_tokens": 284,
+    "usd": 6.792e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:56.247774",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 308,
+    "output_tokens": 23,
+    "usd": 1.724e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:32:58.940492",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 66,
+    "output_tokens": 337,
+    "usd": 3.0259999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:33:00.783091",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 226,
+    "usd": 2.0480000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:33:02.522691",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 855,
+    "output_tokens": 34,
+    "usd": 4.5470000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:33:05.003319",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 478,
+    "usd": 4.054e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:33:21.980721",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 89,
+    "output_tokens": 540,
+    "usd": 0.008367
+  },
+  {
+    "timestamp": "2026-05-07T14:33:24.540900",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 332,
+    "output_tokens": 208,
+    "usd": 3.324e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:33:38.503483",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 58,
+    "output_tokens": 385,
+    "usd": 0.005948999999999999
+  },
+  {
+    "timestamp": "2026-05-07T14:33:40.681920",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 237,
+    "output_tokens": 153,
+    "usd": 2.409e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:33:42.768863",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 40,
+    "output_tokens": 376,
+    "usd": 3.2080000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:33:49.731611",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 75,
+    "output_tokens": 280,
+    "usd": 2.6150000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:33:51.378980",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 428,
+    "output_tokens": 61,
+    "usd": 2.6280000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:00.898035",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 1227,
+    "output_tokens": 456,
+    "usd": 0.010520999999999999
+  },
+  {
+    "timestamp": "2026-05-07T14:34:02.739170",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 333,
+    "output_tokens": 112,
+    "usd": 2.561e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:06.105448",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 51,
+    "output_tokens": 601,
+    "usd": 5.063e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:07.611641",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 40,
+    "usd": 5.55e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:34:09.604794",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 119,
+    "output_tokens": 116,
+    "usd": 1.5229999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:11.253060",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 200,
+    "output_tokens": 64,
+    "usd": 1.5120000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:21.476697",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 284,
+    "output_tokens": 282,
+    "usd": 0.005082000000000001
+  },
+  {
+    "timestamp": "2026-05-07T14:34:23.848676",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 152,
+    "usd": 1.481e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:26.656377",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 67,
+    "output_tokens": 276,
+    "usd": 2.5430000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:30.181109",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 52,
+    "output_tokens": 341,
+    "usd": 2.988e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:33.049374",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 82,
+    "output_tokens": 552,
+    "usd": 4.826e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:35.811702",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 115,
+    "output_tokens": 485,
+    "usd": 4.455e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:37.912886",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 56,
+    "output_tokens": 356,
+    "usd": 3.128e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:39.371159",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 35,
+    "usd": 5.050000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:34:41.407363",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 674,
+    "output_tokens": 32,
+    "usd": 3.626000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:43.350420",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 33,
+    "usd": 4.890000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:34:45.542023",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 81,
+    "output_tokens": 270,
+    "usd": 2.565e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:47.486830",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 217,
+    "output_tokens": 176,
+    "usd": 2.493e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:49.226274",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 324,
+    "output_tokens": 60,
+    "usd": 2.1000000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:51.479954",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 68,
+    "output_tokens": 393,
+    "usd": 3.4840000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:53.734328",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 438,
+    "usd": 3.739e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:56.238718",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 69,
+    "output_tokens": 746,
+    "usd": 6.313e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:34:58.955430",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 62,
+    "output_tokens": 485,
+    "usd": 4.19e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:01.985419",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 424,
+    "usd": 3.692e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:04.425516",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 490,
+    "usd": 4.16e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:06.840276",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 201,
+    "output_tokens": 213,
+    "usd": 2.709e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:09.230455",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 302,
+    "output_tokens": 342,
+    "usd": 4.246e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:11.692552",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 86,
+    "output_tokens": 469,
+    "usd": 4.182e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:14.245267",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 82,
+    "output_tokens": 453,
+    "usd": 4.034e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:16.201661",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 111,
+    "output_tokens": 50,
+    "usd": 9.550000000000002e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:35:29.110863",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 50,
+    "output_tokens": 308,
+    "usd": 0.00477
+  },
+  {
+    "timestamp": "2026-05-07T14:35:31.109426",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 481,
+    "usd": 4.083000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:49.336573",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 161,
+    "output_tokens": 1024,
+    "usd": 0.015843
+  },
+  {
+    "timestamp": "2026-05-07T14:35:51.683216",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 64,
+    "output_tokens": 441,
+    "usd": 3.8480000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:53.922610",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 132,
+    "output_tokens": 429,
+    "usd": 4.092e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:56.019400",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 62,
+    "output_tokens": 157,
+    "usd": 1.566e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:58.039080",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 299,
+    "output_tokens": 85,
+    "usd": 2.175e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:35:59.549547",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 118,
+    "output_tokens": 34,
+    "usd": 8.62e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:36:01.315348",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 258,
+    "output_tokens": 49,
+    "usd": 1.6819999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:12.871552",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 475,
+    "output_tokens": 736,
+    "usd": 0.012465
+  },
+  {
+    "timestamp": "2026-05-07T14:36:15.913928",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 39,
+    "output_tokens": 423,
+    "usd": 3.579e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:17.935059",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 184,
+    "usd": 1.772e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:20.195284",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 142,
+    "output_tokens": 81,
+    "usd": 1.3580000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:22.205172",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 494,
+    "output_tokens": 100,
+    "usd": 3.27e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:24.021654",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 115,
+    "output_tokens": 139,
+    "usd": 1.687e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:26.118364",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 173,
+    "output_tokens": 225,
+    "usd": 2.665e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:28.024884",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 63,
+    "usd": 7.29e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:36:31.832626",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 74,
+    "output_tokens": 353,
+    "usd": 3.194e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:34.904286",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 524,
+    "usd": 4.422e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:36.338991",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 40,
+    "output_tokens": 28,
+    "usd": 4.24e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:36:38.486497",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 40,
+    "output_tokens": 276,
+    "usd": 2.4080000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:41.355862",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 55,
+    "output_tokens": 191,
+    "usd": 1.8030000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:43.997841",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 124,
+    "output_tokens": 336,
+    "usd": 3.308e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:36:57.279318",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 361,
+    "output_tokens": 443,
+    "usd": 0.007728
+  },
+  {
+    "timestamp": "2026-05-07T14:36:59.277286",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 133,
+    "usd": 1.269e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:01.487503",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 31,
+    "usd": 4.7300000000000005e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:37:05.815794",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 123,
+    "output_tokens": 36,
+    "usd": 9.03e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:37:07.626338",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 244,
+    "output_tokens": 138,
+    "usd": 2.324e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:09.707828",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 489,
+    "output_tokens": 98,
+    "usd": 3.2290000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:11.382303",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 51,
+    "output_tokens": 115,
+    "usd": 1.1750000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:13.157712",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 71,
+    "output_tokens": 366,
+    "usd": 3.283e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:14.847854",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 96,
+    "output_tokens": 150,
+    "usd": 1.6800000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:16.580670",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 78,
+    "output_tokens": 131,
+    "usd": 1.4380000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:18.412830",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 74,
+    "output_tokens": 136,
+    "usd": 1.4580000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:20.372966",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 100,
+    "output_tokens": 181,
+    "usd": 1.948e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:22.410005",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 312,
+    "usd": 2.7410000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:24.419730",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 275,
+    "usd": 2.4149999999999997e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:38.129798",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 59,
+    "output_tokens": 372,
+    "usd": 0.005757
+  },
+  {
+    "timestamp": "2026-05-07T14:37:40.804496",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 214,
+    "output_tokens": 169,
+    "usd": 2.4220000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:43.206909",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 319,
+    "usd": 2.802e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:46.073658",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 533,
+    "output_tokens": 327,
+    "usd": 5.2810000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:48.421016",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 469,
+    "output_tokens": 234,
+    "usd": 4.2170000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:51.910763",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 65,
+    "output_tokens": 636,
+    "usd": 5.413e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:54.522086",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 706,
+    "usd": 5.888e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:37:56.264936",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 274,
+    "output_tokens": 175,
+    "usd": 2.7700000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:38:00.360120",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 243,
+    "output_tokens": 152,
+    "usd": 2.4310000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:38:24.267918",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 38,
+    "output_tokens": 752,
+    "usd": 0.011394
+  },
+  {
+    "timestamp": "2026-05-07T14:38:51.713299",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 899,
+    "output_tokens": 937,
+    "usd": 0.016752
+  },
+  {
+    "timestamp": "2026-05-07T14:38:53.719368",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 155,
+    "output_tokens": 87,
+    "usd": 1.471e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:38:55.268540",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 354,
+    "output_tokens": 45,
+    "usd": 2.13e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:38:56.921667",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 61,
+    "usd": 7.3800000000000005e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:39:08.546316",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 75,
+    "output_tokens": 362,
+    "usd": 0.005655
+  },
+  {
+    "timestamp": "2026-05-07T14:39:10.247951",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 216,
+    "usd": 1.933e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:39:31.677641",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 66,
+    "output_tokens": 641,
+    "usd": 0.009813
+  },
+  {
+    "timestamp": "2026-05-07T14:39:33.340682",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 96,
+    "output_tokens": 27,
+    "usd": 6.960000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:39:35.067779",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 194,
+    "output_tokens": 75,
+    "usd": 1.5700000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:39:49.066691",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 166,
+    "output_tokens": 428,
+    "usd": 0.0069180000000000005
+  },
+  {
+    "timestamp": "2026-05-07T14:40:01.581523",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 537,
+    "output_tokens": 649,
+    "usd": 0.011346
+  },
+  {
+    "timestamp": "2026-05-07T14:40:05.362592",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 74,
+    "output_tokens": 707,
+    "usd": 6.026e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:40:07.014004",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 66,
+    "output_tokens": 181,
+    "usd": 1.778e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:40:08.810717",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 275,
+    "output_tokens": 101,
+    "usd": 2.183e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:40:10.995487",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 154,
+    "output_tokens": 230,
+    "usd": 2.6100000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:40:26.742017",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 1196,
+    "output_tokens": 1024,
+    "usd": 0.018948
+  },
+  {
+    "timestamp": "2026-05-07T14:40:28.479277",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 278,
+    "output_tokens": 95,
+    "usd": 2.15e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:40:30.279667",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 216,
+    "output_tokens": 61,
+    "usd": 1.568e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:40:42.921951",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 82,
+    "output_tokens": 394,
+    "usd": 0.006156
+  },
+  {
+    "timestamp": "2026-05-07T14:40:44.929303",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 433,
+    "output_tokens": 251,
+    "usd": 4.173e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:40:48.232028",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 576,
+    "usd": 4.828e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:40:57.974469",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 40,
+    "output_tokens": 299,
+    "usd": 0.004605000000000001
+  },
+  {
+    "timestamp": "2026-05-07T14:40:59.937467",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 314,
+    "output_tokens": 89,
+    "usd": 2.2820000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:41:01.967113",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 68,
+    "output_tokens": 93,
+    "usd": 1.0840000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:41:04.675415",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 164,
+    "output_tokens": 230,
+    "usd": 2.6600000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:41:06.989891",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 204,
+    "output_tokens": 67,
+    "usd": 1.556e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:41:09.852678",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 67,
+    "output_tokens": 397,
+    "usd": 3.511e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:41:12.007915",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 460,
+    "output_tokens": 99,
+    "usd": 3.092e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:41:15.177428",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 542,
+    "usd": 4.581e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:41:30.394118",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 259,
+    "output_tokens": 1024,
+    "usd": 0.016137000000000002
+  },
+  {
+    "timestamp": "2026-05-07T14:41:32.045036",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 431,
+    "output_tokens": 59,
+    "usd": 2.627e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:41:37.499201",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 192,
+    "output_tokens": 180,
+    "usd": 2.4e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:41:51.637322",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 45,
+    "output_tokens": 340,
+    "usd": 0.005235
+  },
+  {
+    "timestamp": "2026-05-07T14:41:53.614150",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 268,
+    "usd": 2.349e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:04.465026",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 78,
+    "output_tokens": 542,
+    "usd": 0.008364
+  },
+  {
+    "timestamp": "2026-05-07T14:42:06.649226",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 128,
+    "output_tokens": 180,
+    "usd": 2.08e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:09.029699",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 434,
+    "output_tokens": 236,
+    "usd": 4.058e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:10.743540",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 181,
+    "output_tokens": 44,
+    "usd": 1.2570000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:13.433777",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 69,
+    "output_tokens": 489,
+    "usd": 4.257e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:15.190466",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 86,
+    "usd": 9.33e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:42:16.862560",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 70,
+    "usd": 7.8e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:42:19.342748",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 66,
+    "output_tokens": 348,
+    "usd": 3.1140000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:21.738229",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 99,
+    "output_tokens": 147,
+    "usd": 1.671e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:24.094363",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 144,
+    "output_tokens": 269,
+    "usd": 2.8720000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:26.082440",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 94,
+    "output_tokens": 376,
+    "usd": 3.478e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:27.978743",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 200,
+    "output_tokens": 77,
+    "usd": 1.616e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:29.488544",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 139,
+    "output_tokens": 15,
+    "usd": 8.15e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:42:32.495273",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 80,
+    "output_tokens": 498,
+    "usd": 4.384000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:34.555821",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 76,
+    "usd": 8.13e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:42:38.543477",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 684,
+    "usd": 5.737e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:42.839558",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 70,
+    "output_tokens": 579,
+    "usd": 4.9819999999999994e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:50.418811",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 144,
+    "output_tokens": 188,
+    "usd": 2.2240000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:42:59.094236",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 174,
+    "output_tokens": 498,
+    "usd": 4.8540000000000006e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:43:01.059419",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 55,
+    "output_tokens": 142,
+    "usd": 1.4109999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:43:03.210736",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 142,
+    "output_tokens": 110,
+    "usd": 1.59e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:43:05.311691",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 91,
+    "output_tokens": 220,
+    "usd": 2.215e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:43:13.344955",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 414,
+    "output_tokens": 469,
+    "usd": 5.822e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:43:16.473446",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 62,
+    "output_tokens": 425,
+    "usd": 3.71e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:43:22.340927",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 540,
+    "usd": 4.56e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:43:27.130458",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 92,
+    "usd": 9.66e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:43:28.866472",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 52,
+    "output_tokens": 39,
+    "usd": 5.72e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:43:49.086832",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 1022,
+    "output_tokens": 861,
+    "usd": 0.015981
+  },
+  {
+    "timestamp": "2026-05-07T14:43:51.515564",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 57,
+    "output_tokens": 65,
+    "usd": 8.050000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:43:54.179818",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 621,
+    "usd": 5.213e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:43:55.975252",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 97,
+    "output_tokens": 34,
+    "usd": 7.57e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:43:57.882808",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 103,
+    "output_tokens": 20,
+    "usd": 6.750000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:43:59.768599",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 79,
+    "output_tokens": 21,
+    "usd": 5.63e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:44:02.427233",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 76,
+    "output_tokens": 414,
+    "usd": 3.691999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:44:18.986866",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1466,
+    "output_tokens": 90,
+    "usd": 8.049999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:44:36.603077",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 684,
+    "output_tokens": 609,
+    "usd": 0.011187
+  },
+  {
+    "timestamp": "2026-05-07T14:44:49.030221",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 1448,
+    "output_tokens": 1024,
+    "usd": 0.019704
+  },
+  {
+    "timestamp": "2026-05-07T14:44:52.677663",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 307,
+    "output_tokens": 404,
+    "usd": 4.767e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:44:56.178617",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 62,
+    "output_tokens": 586,
+    "usd": 4.9980000000000006e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:45:11.724022",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 54,
+    "output_tokens": 331,
+    "usd": 0.005127
+  },
+  {
+    "timestamp": "2026-05-07T14:45:14.386858",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 207,
+    "output_tokens": 355,
+    "usd": 3.875000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:45:35.071506",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 61,
+    "output_tokens": 569,
+    "usd": 0.008718
+  },
+  {
+    "timestamp": "2026-05-07T14:45:37.557991",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 186,
+    "output_tokens": 84,
+    "usd": 1.602e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:45:38.993725",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 210,
+    "output_tokens": 32,
+    "usd": 1.306e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:45:54.879279",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 361,
+    "output_tokens": 384,
+    "usd": 0.006843
+  },
+  {
+    "timestamp": "2026-05-07T14:45:57.600938",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 18,
+    "usd": 3.89e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:45:59.735554",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 139,
+    "output_tokens": 272,
+    "usd": 2.871e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:02.309071",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 573,
+    "output_tokens": 221,
+    "usd": 4.633e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:04.414453",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 82,
+    "output_tokens": 327,
+    "usd": 3.026e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:06.987622",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 182,
+    "output_tokens": 220,
+    "usd": 2.67e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:09.767817",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 165,
+    "output_tokens": 247,
+    "usd": 2.801e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:12.350266",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1060,
+    "output_tokens": 264,
+    "usd": 7.412e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:14.378650",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 154,
+    "output_tokens": 85,
+    "usd": 1.45e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:16.055326",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 64,
+    "usd": 7.47e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:46:18.094333",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 351,
+    "output_tokens": 107,
+    "usd": 2.611e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:20.536301",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 273,
+    "output_tokens": 122,
+    "usd": 2.341e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:22.547898",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 140,
+    "output_tokens": 78,
+    "usd": 1.324e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:24.316613",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 154,
+    "usd": 1.4570000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:36.308433",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 13,
+    "output_tokens": 328,
+    "usd": 0.004959
+  },
+  {
+    "timestamp": "2026-05-07T14:46:37.938013",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 46,
+    "usd": 6.38e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:46:41.503181",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 257,
+    "output_tokens": 184,
+    "usd": 2.7570000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:43.101350",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 233,
+    "output_tokens": 25,
+    "usd": 1.365e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:46.401033",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 55,
+    "output_tokens": 381,
+    "usd": 3.323e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:48.492337",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 229,
+    "output_tokens": 66,
+    "usd": 1.673e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:50.358282",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 142,
+    "usd": 1.346e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:52.266654",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 225,
+    "output_tokens": 93,
+    "usd": 1.8690000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:54.553237",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 166,
+    "output_tokens": 315,
+    "usd": 3.35e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:57.603761",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 89,
+    "output_tokens": 537,
+    "usd": 4.741e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:46:59.379770",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 582,
+    "output_tokens": 87,
+    "usd": 3.6060000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:47:02.012478",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 83,
+    "output_tokens": 588,
+    "usd": 5.1189999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:47:03.486802",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 89,
+    "usd": 9.37e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:47:11.944725",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 21,
+    "output_tokens": 202,
+    "usd": 0.0030930000000000003
+  },
+  {
+    "timestamp": "2026-05-07T14:47:13.780329",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 157,
+    "output_tokens": 58,
+    "usd": 1.249e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:47:16.245210",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 56,
+    "output_tokens": 401,
+    "usd": 3.488e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:47:29.660691",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 30,
+    "output_tokens": 293,
+    "usd": 0.004484999999999999
+  },
+  {
+    "timestamp": "2026-05-07T14:47:31.707078",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 234,
+    "output_tokens": 41,
+    "usd": 1.4980000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:47:33.646748",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 219,
+    "usd": 1.997e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:47:35.289309",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 67,
+    "usd": 7.61e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:47:45.101767",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 178,
+    "usd": 1.649e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:47:46.975147",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 395,
+    "output_tokens": 103,
+    "usd": 2.799e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:47:49.319311",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 92,
+    "output_tokens": 163,
+    "usd": 1.764e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:06.730650",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 30,
+    "output_tokens": 510,
+    "usd": 0.0077399999999999995
+  },
+  {
+    "timestamp": "2026-05-07T14:48:12.360502",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 210,
+    "output_tokens": 161,
+    "usd": 2.338e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:15.136854",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 100,
+    "output_tokens": 377,
+    "usd": 3.516e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:29.485463",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 17,
+    "output_tokens": 416,
+    "usd": 0.006291
+  },
+  {
+    "timestamp": "2026-05-07T14:48:31.195566",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 98,
+    "output_tokens": 24,
+    "usd": 6.820000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:48:33.454982",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 392,
+    "usd": 3.3509999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:36.221221",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 139,
+    "usd": 1.347e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:37.953009",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 808,
+    "output_tokens": 29,
+    "usd": 4.2720000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:40.351582",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 439,
+    "usd": 3.7269999999999994e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:42.700435",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 502,
+    "usd": 4.286e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:45.128476",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 72,
+    "output_tokens": 420,
+    "usd": 3.72e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:47.742456",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 51,
+    "output_tokens": 471,
+    "usd": 4.023e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:51.268874",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 58,
+    "output_tokens": 787,
+    "usd": 6.586000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:54.344176",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 452,
+    "output_tokens": 257,
+    "usd": 4.316e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:56.186245",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 64,
+    "usd": 7.42e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:48:57.754236",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 104,
+    "usd": 1.062e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:48:59.501212",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 178,
+    "output_tokens": 54,
+    "usd": 1.3220000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:01.757945",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 195,
+    "output_tokens": 168,
+    "usd": 2.319e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:03.719293",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 129,
+    "output_tokens": 48,
+    "usd": 1.029e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:06.127526",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 61,
+    "output_tokens": 383,
+    "usd": 3.369e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:08.783005",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 148,
+    "output_tokens": 486,
+    "usd": 4.628e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:12.798272",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 74,
+    "output_tokens": 343,
+    "usd": 3.1140000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:28.650295",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 24,
+    "output_tokens": 414,
+    "usd": 0.006282
+  },
+  {
+    "timestamp": "2026-05-07T14:49:30.799483",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 74,
+    "output_tokens": 211,
+    "usd": 2.0579999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:32.656200",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 61,
+    "output_tokens": 38,
+    "usd": 6.090000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:49:35.258855",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 55,
+    "output_tokens": 551,
+    "usd": 4.683e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:36.789385",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 13,
+    "usd": 3.19e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:49:39.227928",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 203,
+    "output_tokens": 57,
+    "usd": 1.4710000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:40.720269",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 79,
+    "usd": 8.570000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:49:46.314991",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 89,
+    "output_tokens": 517,
+    "usd": 4.581e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:48.103759",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 143,
+    "output_tokens": 63,
+    "usd": 1.219e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:49:51.074931",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1225,
+    "output_tokens": 530,
+    "usd": 0.00010365
+  },
+  {
+    "timestamp": "2026-05-07T14:50:05.514954",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 73,
+    "output_tokens": 412,
+    "usd": 0.006399
+  },
+  {
+    "timestamp": "2026-05-07T14:50:07.856221",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 198,
+    "output_tokens": 275,
+    "usd": 3.19e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:50:09.562144",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 95,
+    "output_tokens": 141,
+    "usd": 1.603e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:50:11.361059",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 253,
+    "output_tokens": 113,
+    "usd": 2.1690000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:50:20.054600",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1251,
+    "output_tokens": 369,
+    "usd": 9.207e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:50:21.430935",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 9,
+    "usd": 2.82e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:50:34.185022",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 842,
+    "output_tokens": 267,
+    "usd": 6.345999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:50:36.747674",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 52,
+    "output_tokens": 474,
+    "usd": 4.0520000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:50:41.245472",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 98,
+    "output_tokens": 501,
+    "usd": 4.497999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:50:43.670053",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 78,
+    "output_tokens": 486,
+    "usd": 4.278e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:50:53.550205",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 80,
+    "output_tokens": 455,
+    "usd": 4.04e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:51:12.815973",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 818,
+    "output_tokens": 856,
+    "usd": 0.015294
+  },
+  {
+    "timestamp": "2026-05-07T14:51:24.874311",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 773,
+    "output_tokens": 801,
+    "usd": 0.014334
+  },
+  {
+    "timestamp": "2026-05-07T14:51:26.988145",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 85,
+    "output_tokens": 68,
+    "usd": 9.69e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:51:29.414534",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 624,
+    "output_tokens": 164,
+    "usd": 4.432000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:51:49.962357",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 32,
+    "output_tokens": 392,
+    "usd": 0.0059759999999999995
+  },
+  {
+    "timestamp": "2026-05-07T14:51:52.698443",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 499,
+    "usd": 4.232e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:51:56.102028",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 71,
+    "output_tokens": 679,
+    "usd": 5.787e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:51:58.599131",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 78,
+    "output_tokens": 455,
+    "usd": 4.03e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:03.030745",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 103,
+    "output_tokens": 572,
+    "usd": 5.091e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:06.757954",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1085,
+    "output_tokens": 871,
+    "usd": 0.00012393000000000001
+  },
+  {
+    "timestamp": "2026-05-07T14:52:08.915349",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 58,
+    "output_tokens": 402,
+    "usd": 3.5060000000000007e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:11.003694",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 82,
+    "output_tokens": 197,
+    "usd": 1.986e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:27.502597",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 48,
+    "output_tokens": 478,
+    "usd": 0.007314
+  },
+  {
+    "timestamp": "2026-05-07T14:52:29.202318",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 162,
+    "output_tokens": 86,
+    "usd": 1.498e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:31.791988",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 73,
+    "output_tokens": 453,
+    "usd": 3.989e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:34.712034",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 94,
+    "output_tokens": 502,
+    "usd": 4.486e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:44.277171",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 17,
+    "output_tokens": 269,
+    "usd": 0.004086
+  },
+  {
+    "timestamp": "2026-05-07T14:52:46.617656",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 105,
+    "output_tokens": 249,
+    "usd": 2.517e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:48.574223",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 57,
+    "output_tokens": 343,
+    "usd": 3.0290000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:50.291750",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 146,
+    "output_tokens": 73,
+    "usd": 1.314e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:52.330979",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 517,
+    "output_tokens": 199,
+    "usd": 4.177e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:54.509592",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 124,
+    "output_tokens": 302,
+    "usd": 3.036e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:56.932739",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 129,
+    "output_tokens": 231,
+    "usd": 2.493e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:52:58.985537",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 442,
+    "output_tokens": 108,
+    "usd": 3.074e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:53:00.823013",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 79,
+    "output_tokens": 177,
+    "usd": 1.811e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:53:02.903977",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 542,
+    "usd": 4.556e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:53:05.330262",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 68,
+    "output_tokens": 376,
+    "usd": 3.3480000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:53:16.902372",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 24,
+    "output_tokens": 332,
+    "usd": 0.005052
+  },
+  {
+    "timestamp": "2026-05-07T14:53:29.091708",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 312,
+    "output_tokens": 686,
+    "usd": 0.011226
+  },
+  {
+    "timestamp": "2026-05-07T14:53:31.033121",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 199,
+    "output_tokens": 80,
+    "usd": 1.635e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:53:33.459502",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 92,
+    "output_tokens": 311,
+    "usd": 2.948e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:54:00.630473",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 707,
+    "output_tokens": 1024,
+    "usd": 0.017481
+  },
+  {
+    "timestamp": "2026-05-07T14:54:32.064475",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 69,
+    "output_tokens": 1024,
+    "usd": 0.015567000000000001
+  },
+  {
+    "timestamp": "2026-05-07T14:54:48.067362",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 413,
+    "output_tokens": 227,
+    "usd": 3.881e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:54:59.702138",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 69,
+    "output_tokens": 346,
+    "usd": 0.005397
+  },
+  {
+    "timestamp": "2026-05-07T14:55:02.839167",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 87,
+    "output_tokens": 470,
+    "usd": 4.195e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:04.269680",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 28,
+    "usd": 4.44e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:55:06.643695",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 603,
+    "usd": 5.0639999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:08.416954",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 118,
+    "usd": 1.169e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:10.055507",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 229,
+    "output_tokens": 24,
+    "usd": 1.337e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:11.777399",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 202,
+    "output_tokens": 28,
+    "usd": 1.2340000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:13.557566",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 130,
+    "output_tokens": 28,
+    "usd": 8.74e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:55:15.481988",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 62,
+    "output_tokens": 302,
+    "usd": 2.726e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:17.960182",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 295,
+    "output_tokens": 274,
+    "usd": 3.667e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:19.885490",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 150,
+    "usd": 1.425e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:22.342995",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 976,
+    "output_tokens": 199,
+    "usd": 6.472e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:24.184828",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 303,
+    "usd": 2.6640000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:26.256670",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 266,
+    "output_tokens": 223,
+    "usd": 3.1140000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:28.020692",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 165,
+    "output_tokens": 42,
+    "usd": 1.161e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:30.395092",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 167,
+    "output_tokens": 259,
+    "usd": 2.9069999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:32.576861",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 67,
+    "output_tokens": 359,
+    "usd": 3.2069999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:34.323912",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 100,
+    "usd": 1.025e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:45.435772",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 33,
+    "output_tokens": 283,
+    "usd": 0.004344
+  },
+  {
+    "timestamp": "2026-05-07T14:55:48.310007",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 655,
+    "output_tokens": 606,
+    "usd": 8.123e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:50.810479",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 96,
+    "usd": 9.829999999999999e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:55:52.911828",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 422,
+    "usd": 3.586e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:55:54.906644",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 307,
+    "output_tokens": 352,
+    "usd": 4.351e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:56:08.179314",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 32,
+    "output_tokens": 403,
+    "usd": 0.006141
+  },
+  {
+    "timestamp": "2026-05-07T14:56:10.063171",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 480,
+    "output_tokens": 165,
+    "usd": 3.72e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:56:14.839396",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 228,
+    "output_tokens": 296,
+    "usd": 3.508e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:56:18.693812",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 346,
+    "usd": 2.9829999999999997e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:56:20.310440",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 147,
+    "usd": 1.4109999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:56:22.320758",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 338,
+    "usd": 2.9089999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:56:24.294930",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 604,
+    "output_tokens": 152,
+    "usd": 4.236e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:56:39.758842",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 42,
+    "output_tokens": 402,
+    "usd": 0.006156
+  },
+  {
+    "timestamp": "2026-05-07T14:56:42.628372",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 463,
+    "usd": 3.9439999999999995e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:56:45.082991",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 539,
+    "output_tokens": 238,
+    "usd": 4.599e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:56:46.621901",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 24,
+    "usd": 4.1199999999999995e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:56:51.227465",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 668,
+    "output_tokens": 1024,
+    "usd": 0.00011532
+  },
+  {
+    "timestamp": "2026-05-07T14:57:03.853709",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 116,
+    "output_tokens": 563,
+    "usd": 5.084e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:57:35.055570",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 56,
+    "output_tokens": 1024,
+    "usd": 0.015528
+  },
+  {
+    "timestamp": "2026-05-07T14:57:37.202723",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 159,
+    "output_tokens": 307,
+    "usd": 3.251e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:57:38.839158",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 119,
+    "usd": 1.182e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:57:40.972152",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 10,
+    "usd": 2.9e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:57:43.393657",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 296,
+    "usd": 2.578e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:57:45.344626",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 67,
+    "output_tokens": 348,
+    "usd": 3.1190000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:57:47.753570",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 178,
+    "output_tokens": 210,
+    "usd": 2.57e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:57:49.595508",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 180,
+    "output_tokens": 149,
+    "usd": 2.092e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:57:51.335335",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 139,
+    "usd": 1.3320000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:57:53.369922",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 328,
+    "output_tokens": 262,
+    "usd": 3.736e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:57:55.227203",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 206,
+    "output_tokens": 100,
+    "usd": 1.83e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:57:56.620584",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 37,
+    "usd": 5.01e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:57:58.811544",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 219,
+    "usd": 1.967e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:58:00.925796",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 502,
+    "output_tokens": 105,
+    "usd": 3.35e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:58:34.141243",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 354,
+    "output_tokens": 1024,
+    "usd": 0.016422
+  },
+  {
+    "timestamp": "2026-05-07T14:58:36.496221",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 363,
+    "usd": 3.124e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:58:38.755529",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 179,
+    "usd": 1.6420000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:58:48.272895",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 149,
+    "output_tokens": 233,
+    "usd": 0.003942
+  },
+  {
+    "timestamp": "2026-05-07T14:58:50.225919",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 328,
+    "output_tokens": 40,
+    "usd": 1.9600000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:58:52.044398",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 307,
+    "usd": 2.6960000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:09.061793",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 157,
+    "output_tokens": 552,
+    "usd": 0.008750999999999998
+  },
+  {
+    "timestamp": "2026-05-07T14:59:10.721179",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 127,
+    "output_tokens": 32,
+    "usd": 8.910000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:59:12.675023",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 259,
+    "output_tokens": 132,
+    "usd": 2.3510000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:15.408677",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 80,
+    "output_tokens": 230,
+    "usd": 2.2400000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:17.391436",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 119,
+    "output_tokens": 165,
+    "usd": 1.915e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:19.400991",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 419,
+    "usd": 3.617000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:21.954677",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 64,
+    "output_tokens": 346,
+    "usd": 3.088e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:23.530252",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 196,
+    "output_tokens": 51,
+    "usd": 1.3880000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:26.261632",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 566,
+    "usd": 4.7930000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:29.309821",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 55,
+    "output_tokens": 515,
+    "usd": 4.3950000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:31.624057",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 64,
+    "output_tokens": 456,
+    "usd": 3.9680000000000006e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:33.652724",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 158,
+    "output_tokens": 81,
+    "usd": 1.4380000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:35.684859",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 15,
+    "usd": 3.2500000000000002e-06
+  },
+  {
+    "timestamp": "2026-05-07T14:59:49.536631",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 31,
+    "output_tokens": 363,
+    "usd": 0.005538
+  },
+  {
+    "timestamp": "2026-05-07T14:59:52.053644",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 181,
+    "output_tokens": 293,
+    "usd": 3.249e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:54.354894",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 99,
+    "output_tokens": 282,
+    "usd": 2.751e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:56.778690",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 109,
+    "output_tokens": 453,
+    "usd": 4.169e-05
+  },
+  {
+    "timestamp": "2026-05-07T14:59:58.505101",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 30,
+    "usd": 5.050000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:00:00.521863",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 64,
+    "output_tokens": 37,
+    "usd": 6.16e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:00:03.844600",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 212,
+    "output_tokens": 294,
+    "usd": 3.412e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:00:19.707875",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 34,
+    "output_tokens": 429,
+    "usd": 0.006536999999999999
+  },
+  {
+    "timestamp": "2026-05-07T15:00:22.276591",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 57,
+    "output_tokens": 138,
+    "usd": 1.389e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:00:25.264732",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 136,
+    "output_tokens": 168,
+    "usd": 2.0240000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:00:27.398012",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 73,
+    "output_tokens": 257,
+    "usd": 2.421e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:00:52.791253",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 800,
+    "output_tokens": 1024,
+    "usd": 0.01776
+  },
+  {
+    "timestamp": "2026-05-07T15:01:18.590986",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 38,
+    "output_tokens": 909,
+    "usd": 0.013748999999999999
+  },
+  {
+    "timestamp": "2026-05-07T15:01:22.588790",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 192,
+    "output_tokens": 464,
+    "usd": 4.672e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:01:24.841520",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 274,
+    "usd": 2.457e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:01:37.366873",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 28,
+    "output_tokens": 264,
+    "usd": 0.004044
+  },
+  {
+    "timestamp": "2026-05-07T15:01:39.280391",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 287,
+    "output_tokens": 123,
+    "usd": 2.4190000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:01:41.288596",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 101,
+    "output_tokens": 255,
+    "usd": 2.5450000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:01:43.305094",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 164,
+    "output_tokens": 254,
+    "usd": 2.8520000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:01:44.737041",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 37,
+    "usd": 5.21e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:01:46.075276",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 54,
+    "usd": 6.57e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:02:13.669576",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 66,
+    "output_tokens": 342,
+    "usd": 0.005328
+  },
+  {
+    "timestamp": "2026-05-07T15:02:15.942470",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 52,
+    "output_tokens": 298,
+    "usd": 2.6439999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:18.299568",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 229,
+    "output_tokens": 129,
+    "usd": 2.177e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:20.448156",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 141,
+    "output_tokens": 253,
+    "usd": 2.7290000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:22.803215",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 717,
+    "output_tokens": 192,
+    "usd": 5.1210000000000006e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:25.167358",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 150,
+    "output_tokens": 60,
+    "usd": 1.23e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:27.173650",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 172,
+    "output_tokens": 52,
+    "usd": 1.276e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:40.333840",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 32,
+    "output_tokens": 298,
+    "usd": 0.004566
+  },
+  {
+    "timestamp": "2026-05-07T15:02:42.874706",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 83,
+    "output_tokens": 434,
+    "usd": 3.887e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:44.449367",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 235,
+    "output_tokens": 30,
+    "usd": 1.4149999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:46.862336",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 428,
+    "output_tokens": 45,
+    "usd": 2.5e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:49.557715",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 855,
+    "usd": 7.070000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:51.063414",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 46,
+    "usd": 5.83e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:02:52.919930",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 103,
+    "output_tokens": 59,
+    "usd": 9.87e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:02:56.119746",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 523,
+    "output_tokens": 223,
+    "usd": 4.3990000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:02:58.538681",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 365,
+    "output_tokens": 370,
+    "usd": 4.785e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:03:00.383012",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 342,
+    "output_tokens": 31,
+    "usd": 1.9580000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:03:06.310575",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 164,
+    "output_tokens": 73,
+    "usd": 1.4040000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:03:08.102637",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 87,
+    "output_tokens": 42,
+    "usd": 7.71e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:03:36.326702",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 68,
+    "output_tokens": 1024,
+    "usd": 0.015564
+  },
+  {
+    "timestamp": "2026-05-07T15:03:48.511619",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 18,
+    "output_tokens": 260,
+    "usd": 0.003954
+  },
+  {
+    "timestamp": "2026-05-07T15:03:53.478190",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 711,
+    "output_tokens": 128,
+    "usd": 4.579000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:03:55.712456",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 70,
+    "output_tokens": 363,
+    "usd": 3.254e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:03.715781",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 26,
+    "output_tokens": 245,
+    "usd": 0.003753
+  },
+  {
+    "timestamp": "2026-05-07T15:04:05.435759",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 56,
+    "usd": 6.53e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:04:07.774962",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 116,
+    "output_tokens": 597,
+    "usd": 5.3559999999999995e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:10.936787",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 61,
+    "output_tokens": 221,
+    "usd": 2.073e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:12.706585",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 172,
+    "output_tokens": 30,
+    "usd": 1.1e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:29.675275",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 36,
+    "output_tokens": 604,
+    "usd": 0.009168
+  },
+  {
+    "timestamp": "2026-05-07T15:04:31.520469",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 63,
+    "output_tokens": 114,
+    "usd": 1.2270000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:34.034052",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 72,
+    "output_tokens": 260,
+    "usd": 2.44e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:36.495006",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 71,
+    "output_tokens": 407,
+    "usd": 3.611e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:38.724860",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 116,
+    "output_tokens": 307,
+    "usd": 3.036e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:42.296282",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 74,
+    "output_tokens": 646,
+    "usd": 5.538e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:44.318786",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 249,
+    "output_tokens": 210,
+    "usd": 2.9250000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:45.849875",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 52,
+    "output_tokens": 33,
+    "usd": 5.240000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:04:49.642189",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 81,
+    "output_tokens": 800,
+    "usd": 6.805e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:52.000408",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 652,
+    "output_tokens": 220,
+    "usd": 5.02e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:54.253278",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 144,
+    "output_tokens": 242,
+    "usd": 2.6560000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:56.529299",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 411,
+    "output_tokens": 335,
+    "usd": 4.735e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:04:58.963678",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 384,
+    "usd": 3.3419999999999995e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:01.317119",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 126,
+    "output_tokens": 150,
+    "usd": 1.83e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:15.963954",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 69,
+    "output_tokens": 1024,
+    "usd": 0.015567000000000001
+  },
+  {
+    "timestamp": "2026-05-07T15:05:19.239844",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 112,
+    "output_tokens": 609,
+    "usd": 5.432e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:21.594352",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 306,
+    "output_tokens": 162,
+    "usd": 2.826e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:23.716439",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 324,
+    "usd": 2.8270000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:25.895129",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 133,
+    "output_tokens": 321,
+    "usd": 3.233e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:27.942067",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1263,
+    "output_tokens": 45,
+    "usd": 6.675000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:30.605663",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 330,
+    "output_tokens": 220,
+    "usd": 3.41e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:32.873848",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 61,
+    "output_tokens": 69,
+    "usd": 8.570000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:05:44.321480",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 27,
+    "output_tokens": 363,
+    "usd": 0.0055260000000000005
+  },
+  {
+    "timestamp": "2026-05-07T15:05:46.375701",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 66,
+    "output_tokens": 108,
+    "usd": 1.1940000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:48.220283",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 59,
+    "output_tokens": 135,
+    "usd": 1.375e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:50.676212",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 70,
+    "output_tokens": 361,
+    "usd": 3.238e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:05:52.428420",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 35,
+    "usd": 4.850000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:06:08.390883",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 62,
+    "output_tokens": 433,
+    "usd": 0.006681
+  },
+  {
+    "timestamp": "2026-05-07T15:06:10.950991",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 203,
+    "output_tokens": 204,
+    "usd": 2.6470000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:22.438632",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 18,
+    "output_tokens": 603,
+    "usd": 0.009099
+  },
+  {
+    "timestamp": "2026-05-07T15:06:25.120396",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 247,
+    "output_tokens": 160,
+    "usd": 2.515e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:27.132947",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 126,
+    "usd": 1.258e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:36.243568",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 47,
+    "output_tokens": 372,
+    "usd": 0.0057209999999999995
+  },
+  {
+    "timestamp": "2026-05-07T15:06:38.498500",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 220,
+    "usd": 1.9900000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:40.750554",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 163,
+    "output_tokens": 192,
+    "usd": 2.3509999999999997e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:42.693899",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 422,
+    "output_tokens": 87,
+    "usd": 2.8060000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:44.427054",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 500,
+    "output_tokens": 23,
+    "usd": 2.684e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:46.589950",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 67,
+    "output_tokens": 390,
+    "usd": 3.455e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:49.044118",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 317,
+    "output_tokens": 366,
+    "usd": 4.513e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:52.629575",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 64,
+    "output_tokens": 484,
+    "usd": 4.1920000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:54.781754",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 64,
+    "output_tokens": 151,
+    "usd": 1.528e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:06:56.584795",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 98,
+    "output_tokens": 50,
+    "usd": 8.9e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:06:58.881034",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 291,
+    "usd": 2.568e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:07:01.742286",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 71,
+    "output_tokens": 376,
+    "usd": 3.363e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:07:04.105192",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 116,
+    "output_tokens": 360,
+    "usd": 3.46e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:07:07.515557",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 388,
+    "output_tokens": 753,
+    "usd": 7.964e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:07:09.933551",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 160,
+    "output_tokens": 65,
+    "usd": 1.3199999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:07:43.113456",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 47,
+    "output_tokens": 1024,
+    "usd": 0.015501000000000001
+  },
+  {
+    "timestamp": "2026-05-07T15:07:45.059252",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 198,
+    "usd": 1.804e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:08:07.020678",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 148,
+    "output_tokens": 703,
+    "usd": 0.010989
+  },
+  {
+    "timestamp": "2026-05-07T15:08:09.252793",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 443,
+    "usd": 3.784e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:08:11.475930",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 147,
+    "output_tokens": 443,
+    "usd": 4.279e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:08:12.852953",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 49,
+    "usd": 6.17e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:08:33.272253",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 691,
+    "output_tokens": 581,
+    "usd": 0.010788
+  },
+  {
+    "timestamp": "2026-05-07T15:08:35.380993",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 409,
+    "output_tokens": 208,
+    "usd": 3.709e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:08:37.957245",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 92,
+    "output_tokens": 432,
+    "usd": 3.9160000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:08:40.254416",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 70,
+    "output_tokens": 171,
+    "usd": 1.7179999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:08:42.094255",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 239,
+    "output_tokens": 40,
+    "usd": 1.515e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:08:44.449940",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 58,
+    "output_tokens": 306,
+    "usd": 2.738e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:08:46.803598",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 125,
+    "output_tokens": 205,
+    "usd": 2.2649999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:08:53.153378",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 118,
+    "output_tokens": 91,
+    "usd": 0.0017189999999999998
+  },
+  {
+    "timestamp": "2026-05-07T15:08:55.948670",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 329,
+    "output_tokens": 153,
+    "usd": 2.8689999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:12.653720",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 1413,
+    "output_tokens": 1024,
+    "usd": 0.019599
+  },
+  {
+    "timestamp": "2026-05-07T15:09:15.727225",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 121,
+    "output_tokens": 55,
+    "usd": 1.045e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:18.261064",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 71,
+    "output_tokens": 451,
+    "usd": 3.963e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:19.775959",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 260,
+    "output_tokens": 13,
+    "usd": 1.404e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:21.426509",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 393,
+    "output_tokens": 167,
+    "usd": 3.3010000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:23.455879",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 70,
+    "output_tokens": 409,
+    "usd": 3.6219999999999995e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:25.307784",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 78,
+    "output_tokens": 146,
+    "usd": 1.558e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:37.191035",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 27,
+    "output_tokens": 621,
+    "usd": 0.009396
+  },
+  {
+    "timestamp": "2026-05-07T15:09:39.850184",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 328,
+    "usd": 2.8340000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:42.613677",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 94,
+    "output_tokens": 373,
+    "usd": 3.454e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:44.297950",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 102,
+    "output_tokens": 76,
+    "usd": 1.1180000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:46.162274",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 347,
+    "usd": 3.0010000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:48.040801",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 196,
+    "output_tokens": 101,
+    "usd": 1.788e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:51.115552",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1141,
+    "output_tokens": 659,
+    "usd": 0.00010977
+  },
+  {
+    "timestamp": "2026-05-07T15:09:52.957613",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 366,
+    "output_tokens": 120,
+    "usd": 2.79e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:09:54.961397",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 59,
+    "output_tokens": 340,
+    "usd": 3.015e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:10:08.016541",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 69,
+    "output_tokens": 692,
+    "usd": 0.010587000000000001
+  },
+  {
+    "timestamp": "2026-05-07T15:10:09.956608",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 428,
+    "output_tokens": 94,
+    "usd": 2.892e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:10:24.540063",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 321,
+    "output_tokens": 794,
+    "usd": 0.012873
+  },
+  {
+    "timestamp": "2026-05-07T15:10:28.377625",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 594,
+    "usd": 4.987000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:10:29.754947",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 127,
+    "output_tokens": 5,
+    "usd": 6.750000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:10:31.347473",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 49,
+    "usd": 6.3200000000000005e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:10:35.146529",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 216,
+    "usd": 1.948e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:10:37.784260",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 361,
+    "usd": 3.093e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:10:40.229857",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 156,
+    "output_tokens": 62,
+    "usd": 1.2760000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:10:50.712279",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 23,
+    "output_tokens": 287,
+    "usd": 0.004373999999999999
+  },
+  {
+    "timestamp": "2026-05-07T15:10:52.759468",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 92,
+    "output_tokens": 83,
+    "usd": 1.124e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:11:05.355990",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 28,
+    "output_tokens": 391,
+    "usd": 0.005949
+  },
+  {
+    "timestamp": "2026-05-07T15:11:08.201224",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 73,
+    "output_tokens": 439,
+    "usd": 3.8769999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:11:09.905500",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 47,
+    "usd": 5.9600000000000005e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:11:36.587680",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 355,
+    "output_tokens": 1024,
+    "usd": 0.016425000000000002
+  },
+  {
+    "timestamp": "2026-05-07T15:11:38.636575",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 95,
+    "output_tokens": 60,
+    "usd": 9.55e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:11:40.888025",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 396,
+    "output_tokens": 229,
+    "usd": 3.812e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:11:42.832761",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 185,
+    "output_tokens": 82,
+    "usd": 1.581e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:11:44.904142",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 188,
+    "output_tokens": 239,
+    "usd": 2.8519999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:11:57.785242",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 41,
+    "output_tokens": 360,
+    "usd": 0.005523
+  },
+  {
+    "timestamp": "2026-05-07T15:12:12.058650",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 29,
+    "output_tokens": 1024,
+    "usd": 0.015447
+  },
+  {
+    "timestamp": "2026-05-07T15:12:13.869541",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 250,
+    "output_tokens": 53,
+    "usd": 1.674e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:12:15.592000",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 131,
+    "output_tokens": 10,
+    "usd": 7.350000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:12:17.476494",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 145,
+    "output_tokens": 81,
+    "usd": 1.373e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:12:19.716832",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 394,
+    "output_tokens": 549,
+    "usd": 6.362e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:12:21.333653",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 40,
+    "output_tokens": 60,
+    "usd": 6.799999999999999e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:12:48.371091",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 36,
+    "output_tokens": 834,
+    "usd": 0.012618
+  },
+  {
+    "timestamp": "2026-05-07T15:12:51.750098",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 122,
+    "output_tokens": 68,
+    "usd": 1.1540000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:12:54.276174",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 520,
+    "output_tokens": 490,
+    "usd": 6.52e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:12:56.463571",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 74,
+    "output_tokens": 357,
+    "usd": 3.226e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:12:59.123033",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 258,
+    "usd": 2.274e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:13:00.921377",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 56,
+    "output_tokens": 113,
+    "usd": 1.1840000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:13:03.004004",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 116,
+    "output_tokens": 214,
+    "usd": 2.2920000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:13:14.891608",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 41,
+    "output_tokens": 328,
+    "usd": 0.005043
+  },
+  {
+    "timestamp": "2026-05-07T15:13:18.070113",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 615,
+    "output_tokens": 356,
+    "usd": 5.923e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:13:20.934535",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 68,
+    "output_tokens": 613,
+    "usd": 5.244e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:13:22.776110",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 95,
+    "output_tokens": 120,
+    "usd": 1.435e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:13:37.485595",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 168,
+    "output_tokens": 625,
+    "usd": 0.009878999999999999
+  },
+  {
+    "timestamp": "2026-05-07T15:13:40.800959",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 87,
+    "output_tokens": 525,
+    "usd": 4.635e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:13:43.807308",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 72,
+    "output_tokens": 511,
+    "usd": 4.448e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:13:47.457084",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 120,
+    "output_tokens": 515,
+    "usd": 4.720000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:13:50.835750",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 519,
+    "output_tokens": 581,
+    "usd": 7.243000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:13:52.780354",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 278,
+    "usd": 2.459e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:23.756512",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 52,
+    "output_tokens": 903,
+    "usd": 0.013701
+  },
+  {
+    "timestamp": "2026-05-07T15:14:25.344817",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 29,
+    "usd": 4.42e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:14:27.492543",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 274,
+    "output_tokens": 208,
+    "usd": 3.034e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:29.440695",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 51,
+    "output_tokens": 341,
+    "usd": 2.983e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:31.732197",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 167,
+    "output_tokens": 531,
+    "usd": 5.0830000000000006e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:34.354103",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 572,
+    "usd": 4.806e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:36.709665",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 643,
+    "usd": 5.383999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:38.928908",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 275,
+    "usd": 2.4999999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:41.316938",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 255,
+    "output_tokens": 148,
+    "usd": 2.459e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:43.724667",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 125,
+    "output_tokens": 374,
+    "usd": 3.617e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:45.917124",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 65,
+    "output_tokens": 483,
+    "usd": 4.189e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:47.763847",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 80,
+    "output_tokens": 22,
+    "usd": 5.76e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:14:49.921631",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 213,
+    "output_tokens": 226,
+    "usd": 2.8730000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:52.189461",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 89,
+    "output_tokens": 304,
+    "usd": 2.877e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:54.620391",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 366,
+    "output_tokens": 526,
+    "usd": 6.038e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:56.974782",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 136,
+    "output_tokens": 227,
+    "usd": 2.4959999999999998e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:14:59.751748",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 97,
+    "output_tokens": 186,
+    "usd": 1.9730000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:01.396147",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 17,
+    "usd": 3.5600000000000002e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:15:03.335586",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 430,
+    "output_tokens": 157,
+    "usd": 3.406e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:05.690835",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 73,
+    "output_tokens": 341,
+    "usd": 3.093e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:07.941397",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 19,
+    "usd": 3.87e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:15:10.297390",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 100,
+    "output_tokens": 459,
+    "usd": 4.172e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:13.062270",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 149,
+    "output_tokens": 375,
+    "usd": 3.745e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:15.012677",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 75,
+    "output_tokens": 183,
+    "usd": 1.8390000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:18.079497",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 161,
+    "output_tokens": 336,
+    "usd": 3.493e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:19.773298",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 9,
+    "usd": 2.82e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:15:23.814250",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 40,
+    "output_tokens": 514,
+    "usd": 4.312e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:25.827827",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 177,
+    "output_tokens": 106,
+    "usd": 1.733e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:27.735420",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 242,
+    "usd": 2.171e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:29.863662",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 358,
+    "usd": 3.104e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:35.897678",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 275,
+    "output_tokens": 79,
+    "usd": 2.0070000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:38.300412",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 138,
+    "output_tokens": 538,
+    "usd": 4.994e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:44.009163",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 89,
+    "output_tokens": 53,
+    "usd": 8.69e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:15:51.668924",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 666,
+    "output_tokens": 229,
+    "usd": 5.1620000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:15:54.331350",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 76,
+    "usd": 8.43e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:16:00.226732",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 242,
+    "output_tokens": 14,
+    "usd": 1.322e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:02.375168",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 231,
+    "usd": 2.083e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:04.676930",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 262,
+    "output_tokens": 124,
+    "usd": 2.302e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:10.917967",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 570,
+    "output_tokens": 438,
+    "usd": 6.354e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:15.476314",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 50,
+    "usd": 6.300000000000001e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:16:20.325954",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 464,
+    "output_tokens": 71,
+    "usd": 2.888e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:42.668834",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 34,
+    "output_tokens": 664,
+    "usd": 0.010062
+  },
+  {
+    "timestamp": "2026-05-07T15:16:44.536860",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 501,
+    "output_tokens": 95,
+    "usd": 3.265e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:46.760893",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 126,
+    "output_tokens": 271,
+    "usd": 2.798e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:48.708669",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 243,
+    "output_tokens": 91,
+    "usd": 1.9430000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:50.275586",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 51,
+    "output_tokens": 52,
+    "usd": 6.71e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:16:52.596168",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 221,
+    "output_tokens": 94,
+    "usd": 1.857e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:55.255081",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 641,
+    "usd": 5.373e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:57.171782",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 229,
+    "output_tokens": 165,
+    "usd": 2.4650000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:16:59.253566",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 354,
+    "usd": 3.082e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:01.650113",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 56,
+    "output_tokens": 521,
+    "usd": 4.448e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:03.392410",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 235,
+    "output_tokens": 29,
+    "usd": 1.4069999999999999e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:05.711102",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 104,
+    "output_tokens": 485,
+    "usd": 4.4e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:09.934102",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 61,
+    "output_tokens": 231,
+    "usd": 2.153e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:22.293330",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 503,
+    "output_tokens": 129,
+    "usd": 3.547e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:24.163482",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 59,
+    "usd": 7.72e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:17:26.390159",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 200,
+    "usd": 1.84e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:28.598671",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 64,
+    "output_tokens": 429,
+    "usd": 3.752000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:30.591096",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 153,
+    "usd": 1.434e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:32.491861",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 99,
+    "output_tokens": 37,
+    "usd": 7.91e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:17:33.868069",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 11,
+    "usd": 3.08e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:17:35.814977",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 319,
+    "usd": 2.802e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:49.636149",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 26,
+    "output_tokens": 367,
+    "usd": 0.005583
+  },
+  {
+    "timestamp": "2026-05-07T15:17:52.086411",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 139,
+    "output_tokens": 218,
+    "usd": 2.4390000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:53.664409",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 66,
+    "usd": 7.43e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:17:55.571954",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 178,
+    "usd": 1.654e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:57.145693",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 319,
+    "output_tokens": 42,
+    "usd": 1.9310000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:17:59.258393",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 41,
+    "output_tokens": 507,
+    "usd": 4.261000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:18:01.781070",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 201,
+    "output_tokens": 410,
+    "usd": 4.285e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:18:03.728312",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 238,
+    "output_tokens": 180,
+    "usd": 2.6300000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:18:06.224000",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 371,
+    "output_tokens": 163,
+    "usd": 3.159e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:18:08.109522",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 17,
+    "usd": 3.8100000000000004e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:18:10.116012",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 300,
+    "usd": 2.635e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:18:13.485791",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 79,
+    "output_tokens": 554,
+    "usd": 4.8270000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:18:22.545840",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 28,
+    "output_tokens": 248,
+    "usd": 0.003804
+  },
+  {
+    "timestamp": "2026-05-07T15:18:33.776487",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1290,
+    "output_tokens": 1024,
+    "usd": 0.00014642
+  },
+  {
+    "timestamp": "2026-05-07T15:18:40.118921",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 229,
+    "output_tokens": 110,
+    "usd": 2.025e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:18:42.473739",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 57,
+    "output_tokens": 246,
+    "usd": 2.2530000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:18:46.477467",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 184,
+    "output_tokens": 72,
+    "usd": 1.4960000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:18:48.378889",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 187,
+    "output_tokens": 38,
+    "usd": 1.239e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:18:58.458735",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 85,
+    "output_tokens": 394,
+    "usd": 0.006165
+  },
+  {
+    "timestamp": "2026-05-07T15:19:00.704044",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 116,
+    "output_tokens": 137,
+    "usd": 1.6760000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:19:05.719648",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 278,
+    "output_tokens": 170,
+    "usd": 2.75e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:19:12.275838",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 59,
+    "output_tokens": 489,
+    "usd": 4.2069999999999995e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:19:27.428911",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 29,
+    "output_tokens": 398,
+    "usd": 0.006057
+  },
+  {
+    "timestamp": "2026-05-07T15:19:29.887102",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 444,
+    "usd": 3.8520000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:19:32.445762",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 52,
+    "output_tokens": 276,
+    "usd": 2.468e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:19:35.722861",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 67,
+    "output_tokens": 280,
+    "usd": 2.5750000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:19:37.563086",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 189,
+    "output_tokens": 106,
+    "usd": 1.793e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:19:40.330492",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 698,
+    "output_tokens": 641,
+    "usd": 8.618e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:19:43.509723",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 87,
+    "output_tokens": 664,
+    "usd": 5.7470000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:19:53.324445",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 103,
+    "output_tokens": 74,
+    "usd": 1.107e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:19:55.679412",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 412,
+    "usd": 3.516e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:20:01.401844",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 170,
+    "output_tokens": 285,
+    "usd": 3.13e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:20:04.681615",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 81,
+    "output_tokens": 308,
+    "usd": 2.869e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:20:19.627939",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 40,
+    "output_tokens": 451,
+    "usd": 0.0068850000000000005
+  },
+  {
+    "timestamp": "2026-05-07T15:20:30.508216",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 31,
+    "output_tokens": 299,
+    "usd": 0.0045780000000000005
+  },
+  {
+    "timestamp": "2026-05-07T15:20:33.072976",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 265,
+    "output_tokens": 259,
+    "usd": 3.397e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:21:05.631917",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 45,
+    "output_tokens": 1024,
+    "usd": 0.015495
+  },
+  {
+    "timestamp": "2026-05-07T15:21:08.498725",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 69,
+    "output_tokens": 542,
+    "usd": 4.681e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:21:21.605791",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 24,
+    "output_tokens": 1024,
+    "usd": 0.015432
+  },
+  {
+    "timestamp": "2026-05-07T15:21:23.698091",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 69,
+    "usd": 7.67e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:21:36.456263",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 29,
+    "output_tokens": 398,
+    "usd": 0.006057
+  },
+  {
+    "timestamp": "2026-05-07T15:21:38.911151",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 50,
+    "output_tokens": 449,
+    "usd": 3.842e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:21:40.957603",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 100,
+    "output_tokens": 11,
+    "usd": 5.8800000000000005e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:21:42.698949",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 47,
+    "output_tokens": 50,
+    "usd": 6.35e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:21:44.952940",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 127,
+    "output_tokens": 304,
+    "usd": 3.067e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:21:47.511973",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 633,
+    "usd": 5.334e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:21:50.072986",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 389,
+    "output_tokens": 365,
+    "usd": 4.8650000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:22:06.836531",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 63,
+    "output_tokens": 498,
+    "usd": 0.007659
+  },
+  {
+    "timestamp": "2026-05-07T15:22:20.487673",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 154,
+    "output_tokens": 349,
+    "usd": 0.005697
+  },
+  {
+    "timestamp": "2026-05-07T15:22:22.328342",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 104,
+    "usd": 1.042e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:22:24.273307",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 190,
+    "output_tokens": 42,
+    "usd": 1.286e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:22:26.263281",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 53,
+    "output_tokens": 53,
+    "usd": 6.89e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:22:28.985811",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 67,
+    "output_tokens": 473,
+    "usd": 4.1190000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:22:41.479948",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 103,
+    "output_tokens": 402,
+    "usd": 0.006339
+  },
+  {
+    "timestamp": "2026-05-07T15:22:56.939675",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 57,
+    "output_tokens": 417,
+    "usd": 0.006426
+  },
+  {
+    "timestamp": "2026-05-07T15:23:02.871776",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 96,
+    "output_tokens": 374,
+    "usd": 3.472e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:04.960799",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 44,
+    "output_tokens": 544,
+    "usd": 4.572e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:06.770454",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 103,
+    "usd": 1.054e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:09.538569",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 75,
+    "output_tokens": 343,
+    "usd": 3.1190000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:12.118064",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 55,
+    "output_tokens": 676,
+    "usd": 5.6829999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:26.740201",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 67,
+    "output_tokens": 438,
+    "usd": 0.006771
+  },
+  {
+    "timestamp": "2026-05-07T15:23:29.394553",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 439,
+    "output_tokens": 334,
+    "usd": 4.867e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:39.745498",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 22,
+    "output_tokens": 222,
+    "usd": 0.003396
+  },
+  {
+    "timestamp": "2026-05-07T15:23:44.969445",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 1849,
+    "output_tokens": 358,
+    "usd": 0.00012109
+  },
+  {
+    "timestamp": "2026-05-07T15:23:46.809124",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 265,
+    "output_tokens": 82,
+    "usd": 1.9810000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:48.453126",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 46,
+    "output_tokens": 135,
+    "usd": 1.31e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:50.394157",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 240,
+    "output_tokens": 59,
+    "usd": 1.672e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:52.751103",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 77,
+    "output_tokens": 659,
+    "usd": 5.6569999999999995e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:54.624065",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 193,
+    "output_tokens": 60,
+    "usd": 1.445e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:56.688238",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 136,
+    "output_tokens": 145,
+    "usd": 1.84e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:23:58.141685",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 41,
+    "usd": 5.53e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:23:59.508338",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 42,
+    "output_tokens": 10,
+    "usd": 2.9e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:24:01.964221",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 884,
+    "output_tokens": 64,
+    "usd": 4.932e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:07.995081",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 208,
+    "output_tokens": 85,
+    "usd": 1.72e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:09.439299",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 21,
+    "usd": 3.83e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:24:11.496280",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 65,
+    "output_tokens": 128,
+    "usd": 1.349e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:13.574040",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 183,
+    "output_tokens": 171,
+    "usd": 2.283e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:15.889977",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 73,
+    "output_tokens": 248,
+    "usd": 2.349e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:17.944220",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 149,
+    "output_tokens": 179,
+    "usd": 2.177e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:24.014707",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 260,
+    "output_tokens": 143,
+    "usd": 2.4439999999999996e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:26.048163",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 216,
+    "output_tokens": 11,
+    "usd": 1.168e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:27.435784",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 40,
+    "output_tokens": 34,
+    "usd": 4.7200000000000005e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:24:30.580883",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 195,
+    "output_tokens": 114,
+    "usd": 1.887e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:33.301295",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 62,
+    "output_tokens": 178,
+    "usd": 1.734e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:34.797407",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 39,
+    "usd": 5.37e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:24:36.479627",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 153,
+    "output_tokens": 24,
+    "usd": 9.57e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:24:38.582462",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 102,
+    "output_tokens": 361,
+    "usd": 3.3979999999999997e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:42.416163",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 134,
+    "output_tokens": 32,
+    "usd": 9.26e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:24:45.590805",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 73,
+    "output_tokens": 477,
+    "usd": 4.181e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:48.101328",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 82,
+    "output_tokens": 470,
+    "usd": 4.17e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:24:56.045998",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 441,
+    "output_tokens": 85,
+    "usd": 2.885e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:25:10.408550",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 55,
+    "output_tokens": 421,
+    "usd": 0.0064800000000000005
+  },
+  {
+    "timestamp": "2026-05-07T15:25:11.958131",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 86,
+    "usd": 9.33e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:25:13.955600",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 100,
+    "output_tokens": 183,
+    "usd": 1.9640000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:25:15.900178",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 282,
+    "output_tokens": 113,
+    "usd": 2.3140000000000005e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:25:17.642709",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 45,
+    "output_tokens": 263,
+    "usd": 2.329e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:25:31.262868",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 38,
+    "output_tokens": 1024,
+    "usd": 0.015474
+  },
+  {
+    "timestamp": "2026-05-07T15:25:33.308961",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 49,
+    "output_tokens": 216,
+    "usd": 1.9730000000000003e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:25:36.481650",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 60,
+    "output_tokens": 355,
+    "usd": 3.1400000000000004e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:25:38.530906",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 73,
+    "usd": 7.99e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:25:40.686097",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 431,
+    "output_tokens": 202,
+    "usd": 3.771e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:25:43.138141",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 346,
+    "output_tokens": 263,
+    "usd": 3.834e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:25:46.620758",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 54,
+    "output_tokens": 777,
+    "usd": 6.486e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:25:50.513386",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 116,
+    "output_tokens": 270,
+    "usd": 2.7400000000000002e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:25:59.729227",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 431,
+    "output_tokens": 167,
+    "usd": 3.491e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:26:02.493696",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 217,
+    "output_tokens": 397,
+    "usd": 4.261e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:26:12.108467",
+    "route": "heavy",
+    "backend": "heavy",
+    "input_tokens": 21,
+    "output_tokens": 279,
+    "usd": 0.004248
+  },
+  {
+    "timestamp": "2026-05-07T15:26:14.371216",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 55,
+    "output_tokens": 239,
+    "usd": 2.187e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:26:17.170195",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 48,
+    "output_tokens": 859,
+    "usd": 7.112e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:26:20.310035",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 84,
+    "output_tokens": 88,
+    "usd": 1.124e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:26:23.460872",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 656,
+    "output_tokens": 121,
+    "usd": 4.248000000000001e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:26:28.168900",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 85,
+    "output_tokens": 50,
+    "usd": 8.25e-06
+  },
+  {
+    "timestamp": "2026-05-07T15:26:30.549969",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 43,
+    "output_tokens": 298,
+    "usd": 2.599e-05
+  },
+  {
+    "timestamp": "2026-05-07T15:26:34.751728",
+    "route": "fast",
+    "backend": "fast",
+    "input_tokens": 65,
+    "output_tokens": 254,
+    "usd": 2.3570000000000003e-05
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "run_timestamp": "2026-05-07T15:26:35.161210Z",
+  "elapsed_seconds": 4498.45,
+  "total_requests_attempted": 1000,
+  "total_requests_completed": 1000,
+  "total_errors": 0,
+  "aborted": false,
+  "abort_reason": "",
+  "budget_cap_usd": 15.0,
+  "ledger_summary": {
+    "total_requests": 1000,
+    "fast_requests": 863,
+    "heavy_requests": 137,
+    "total_cost_usd": 1.17503503,
+    "savings_vs_always_heavy_usd": 3.58146197
+  },
+  "router_cost_usd": 0.538291,
+  "router_calls": 1003,
+  "router_input_tokens": 242761,
+  "router_output_tokens": 59106,
+  "router_failsafe_count": 3,
+  "router_errors": 0,
+  "total_cost_usd_router_plus_backend": 1.713326,
+  "cost_if_always_heavy_usd": 4.756497,
+  "savings_usd": 3.043171,
+  "savings_pct": 63.98,
+  "routing_breakdown": {
+    "fast": 863,
+    "heavy": 137,
+    "router_failsafe": 3
+  },
+  "category_breakdown": {
+    "Closed QA": {
+      "fast": 111
+    },
+    "Open QA": {
+      "fast": 108,
+      "heavy": 4
+    },
+    "Chat": {
+      "fast": 102,
+      "heavy": 9
+    },
+    "Summarize": {
+      "fast": 111
+    },
+    "Generation": {
+      "heavy": 52,
+      "fast": 59
+    },
+    "Classify": {
+      "fast": 109,
+      "heavy": 2
+    },
+    "Brainstorm": {
+      "heavy": 27,
+      "fast": 84
+    },
+    "Coding": {
+      "fast": 89,
+      "heavy": 22
+    },
+    "Rewrite": {
+      "fast": 90,
+      "heavy": 21
+    }
+  },
+  "category_input_counts": {
+    "Closed QA": 111,
+    "Open QA": 112,
+    "Chat": 111,
+    "Summarize": 111,
+    "Generation": 111,
+    "Classify": 111,
+    "Brainstorm": 111,
+    "Coding": 111,
+    "Rewrite": 111
+  },
+  "models": {
+    "router": "claude-haiku-4-5",
+    "fast": "groq/llama-3.1-8b-instant",
+    "heavy": "anthropic/claude-sonnet-4-5"
+  },
+  "pricing_per_1m_usd": {
+    "router_in": 1.0,
+    "router_out": 5.0,
+    "fast_in": 0.05,
+    "fast_out": 0.08,
+    "heavy_in": 3.0,
+    "heavy_out": 15.0
+  },
+  "errors_first_10": []
+}
