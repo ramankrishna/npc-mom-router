@@ -36,18 +36,17 @@ from npc_mom_router.types import RoutingDecision
 # --- config ------------------------------------------------------------------
 
 ROUTER_MODEL = "claude-haiku-4-5"
-# NOTE: original spec was llama-3.3-70b-versatile, but our Groq key is on the
-# free tier (100k TPD on 70B) which can't sustain a 1000-prompt run. We switch
-# to llama-3.1-8b-instant (500k TPD) so the run can complete today; the
-# routing-savings ratio becomes more dramatic but absolute savings shrink.
-FAST_MODEL = "llama-3.1-8b-instant"
+# Hyperbolic serverless inference for Llama 3.3 70B (matches the spec'd model;
+# Groq free-tier 70B was capped at 100k TPD so we use Hyperbolic instead).
+FAST_MODEL = "meta-llama/Llama-3.3-70B-Instruct"
+FAST_BASE_URL = "https://api.hyperbolic.xyz/v1"
 HEAVY_MODEL = "claude-sonnet-4-5"
 
 # pricing per 1M tokens (USD)
 ROUTER_IN_PER_M = 1.00
 ROUTER_OUT_PER_M = 5.00
-FAST_IN_PER_M = 0.05   # llama-3.1-8b-instant on Groq
-FAST_OUT_PER_M = 0.08
+FAST_IN_PER_M = 0.40   # Hyperbolic Llama-3.3-70B-Instruct flat rate
+FAST_OUT_PER_M = 0.40
 HEAVY_IN_PER_M = 3.00
 HEAVY_OUT_PER_M = 15.00
 
@@ -199,14 +198,15 @@ def first_user_message(row: dict[str, Any]) -> str | None:
 # --- runner ------------------------------------------------------------------
 
 
-def build_client(anthropic_key: str, groq_key: str) -> tuple[MoMClient, CostTrackingHaikuRouter]:
+def build_client(anthropic_key: str, fast_key: str) -> tuple[MoMClient, CostTrackingHaikuRouter]:
     router = CostTrackingHaikuRouter(api_key=anthropic_key)
     client = MoMClient(
         router=router,  # type: ignore[arg-type]
         backends={
             "fast": BackendConfig(
-                kind="groq",
-                api_key=groq_key,
+                kind="oai_compat",
+                base_url=FAST_BASE_URL,
+                api_key=fast_key,
                 model=FAST_MODEL,
                 cost_per_1m_input=FAST_IN_PER_M,
                 cost_per_1m_output=FAST_OUT_PER_M,
@@ -270,12 +270,12 @@ def run_with_retry(
 
 def run_benchmark() -> dict[str, Any]:
     anthropic_key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
-    groq_key = os.environ.get("GROQ_API_KEY", "").strip()
+    fast_key = os.environ.get("HYPERBOLIC_API_KEY", "").strip()
     if not anthropic_key or not anthropic_key.startswith("sk-"):
         print("ERROR: ANTHROPIC_API_KEY missing or invalid", file=sys.stderr)
         sys.exit(2)
-    if not groq_key or not groq_key.startswith("gsk_"):
-        print("ERROR: GROQ_API_KEY missing or invalid", file=sys.stderr)
+    if not fast_key:
+        print("ERROR: HYPERBOLIC_API_KEY missing", file=sys.stderr)
         sys.exit(2)
 
     print(f"[info] loading {TARGET_PROMPTS} balanced prompts from HuggingFaceH4/no_robots ...")
@@ -285,10 +285,11 @@ def run_benchmark() -> dict[str, Any]:
     for c, n in cat_counts.most_common():
         print(f"        {c:>12}: {n}")
 
-    client, router = build_client(anthropic_key, groq_key)
+    client, router = build_client(anthropic_key, fast_key)
 
     routing_breakdown: Counter[str] = Counter()
     category_breakdown: dict[str, Counter[str]] = defaultdict(Counter)
+    samples: list[dict[str, Any]] = []  # full prompt+response capture for downstream eval
     completed = 0
     errors = 0
     error_log: list[dict[str, Any]] = []
@@ -329,6 +330,24 @@ def run_benchmark() -> dict[str, Any]:
             if reason == "router_failsafe":
                 routing_breakdown["router_failsafe"] += 1
             completed += 1
+            try:
+                content = resp.choices[0].message.content or ""
+            except Exception:  # noqa: BLE001
+                content = ""
+            backend_used = (
+                FAST_MODEL if route == "fast"
+                else HEAVY_MODEL if route == "heavy"
+                else HEAVY_MODEL
+            )
+            samples.append({
+                "index": i,
+                "category": cat,
+                "route": route,
+                "reason": reason,
+                "backend_model": backend_used,
+                "prompt": prompt,
+                "response": content,
+            })
         except Exception as exc:  # noqa: BLE001
             errors += 1
             error_log.append(
@@ -352,6 +371,9 @@ def run_benchmark() -> dict[str, Any]:
         pbar.update(1)
         if (i + 1) % 100 == 0:
             ckpt_path.write_text(json.dumps(_snapshot(), indent=2, default=str))
+            (BENCH_DIR / ".cache" / "samples_partial.json").write_text(
+                json.dumps(samples, indent=2, default=str, ensure_ascii=False)
+            )
         if INTER_REQUEST_SLEEP > 0:
             time.sleep(INTER_REQUEST_SLEEP)
 
@@ -413,7 +435,7 @@ def run_benchmark() -> dict[str, Any]:
         "category_input_counts": dict(cat_counts),
         "models": {
             "router": ROUTER_MODEL,
-            "fast": f"groq/{FAST_MODEL}",
+            "fast": f"hyperbolic/{FAST_MODEL}",
             "heavy": f"anthropic/{HEAVY_MODEL}",
         },
         "pricing_per_1m_usd": {
@@ -434,6 +456,11 @@ def run_benchmark() -> dict[str, Any]:
 
     # also dump the per-request ledger
     client.ledger.dump(BENCH_DIR / f"ledger-{ts}.json")
+
+    # sidecar with prompts + responses for downstream quality eval
+    samples_path = BENCH_DIR / f"samples-{ts}.json"
+    samples_path.write_text(json.dumps(samples, indent=2, default=str, ensure_ascii=False))
+    print(f"[ok] wrote {samples_path}")
 
     return result
 

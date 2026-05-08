@@ -1,0 +1,93 @@
+{
+  "run_timestamp": "2026-05-08T01:03:32.849450Z",
+  "elapsed_seconds": 8096.7,
+  "total_requests_attempted": 1000,
+  "total_requests_completed": 1000,
+  "total_errors": 0,
+  "aborted": false,
+  "abort_reason": "",
+  "budget_cap_usd": 15.0,
+  "ledger_summary": {
+    "total_requests": 1000,
+    "fast_requests": 865,
+    "heavy_requests": 135,
+    "total_cost_usd": 1.2754958,
+    "savings_vs_always_heavy_usd": 3.2898142
+  },
+  "router_cost_usd": 0.535239,
+  "router_calls": 1000,
+  "router_input_tokens": 240969,
+  "router_output_tokens": 58854,
+  "router_failsafe_count": 3,
+  "router_errors": 0,
+  "total_cost_usd_router_plus_backend": 1.810735,
+  "cost_if_always_heavy_usd": 4.56531,
+  "savings_usd": 2.754575,
+  "savings_pct": 60.34,
+  "routing_breakdown": {
+    "fast": 865,
+    "heavy": 135,
+    "router_failsafe": 3
+  },
+  "category_breakdown": {
+    "Closed QA": {
+      "fast": 111
+    },
+    "Open QA": {
+      "fast": 108,
+      "heavy": 4
+    },
+    "Chat": {
+      "fast": 104,
+      "heavy": 7
+    },
+    "Summarize": {
+      "fast": 111
+    },
+    "Generation": {
+      "heavy": 52,
+      "fast": 59
+    },
+    "Classify": {
+      "fast": 109,
+      "heavy": 2
+    },
+    "Brainstorm": {
+      "heavy": 27,
+      "fast": 84
+    },
+    "Coding": {
+      "fast": 89,
+      "heavy": 22
+    },
+    "Rewrite": {
+      "fast": 90,
+      "heavy": 21
+    }
+  },
+  "category_input_counts": {
+    "Closed QA": 111,
+    "Open QA": 112,
+    "Chat": 111,
+    "Summarize": 111,
+    "Generation": 111,
+    "Classify": 111,
+    "Brainstorm": 111,
+    "Coding": 111,
+    "Rewrite": 111
+  },
+  "models": {
+    "router": "claude-haiku-4-5",
+    "fast": "hyperbolic/meta-llama/Llama-3.3-70B-Instruct",
+    "heavy": "anthropic/claude-sonnet-4-5"
+  },
+  "pricing_per_1m_usd": {
+    "router_in": 1.0,
+    "router_out": 5.0,
+    "fast_in": 0.4,
+    "fast_out": 0.4,
+    "heavy_in": 3.0,
+    "heavy_out": 15.0
+  },
+  "errors_first_10": []
+}
