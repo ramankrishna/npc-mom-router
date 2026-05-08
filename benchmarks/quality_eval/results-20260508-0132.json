@@ -1,0 +1,98 @@
+{
+  "run_timestamp": "2026-05-08T01:32:10.958876Z",
+  "elapsed_seconds": 1663.47,
+  "source_samples_path": "benchmarks/samples-20260508-0103.json",
+  "n_samples_attempted": 200,
+  "n_samples_completed": 200,
+  "n_judge_failsafes": 0,
+  "n_sample_errors": 0,
+  "aborted": false,
+  "abort_reason": "",
+  "budget_cap_usd": 30.0,
+  "models": {
+    "fast": "hyperbolic/meta-llama/Llama-3.3-70B-Instruct",
+    "heavy": "anthropic/claude-sonnet-4-5",
+    "judge": "openai/gpt-5"
+  },
+  "headline": {
+    "fast_acceptable_pct": 88.5,
+    "heavy_materially_better_pct": 16.5,
+    "fast_acceptable_AND_heavy_not_materially_better_pct": 83.0,
+    "n_eligible": 200,
+    "n_fast_acceptable": 177,
+    "n_heavy_materially_better": 33,
+    "n_routing_wins": 166
+  },
+  "margin_breakdown": {
+    "none": 28,
+    "minor": 125,
+    "moderate": 32,
+    "significant": 15
+  },
+  "category_breakdown": {
+    "Rewrite": {
+      "n": 21,
+      "fast_acceptable_pct": 100.0,
+      "heavy_better_pct": 0.0
+    },
+    "Summarize": {
+      "n": 26,
+      "fast_acceptable_pct": 100.0,
+      "heavy_better_pct": 11.54
+    },
+    "Chat": {
+      "n": 24,
+      "fast_acceptable_pct": 87.5,
+      "heavy_better_pct": 12.5
+    },
+    "Classify": {
+      "n": 25,
+      "fast_acceptable_pct": 96.0,
+      "heavy_better_pct": 4.0
+    },
+    "Open QA": {
+      "n": 25,
+      "fast_acceptable_pct": 60.0,
+      "heavy_better_pct": 48.0
+    },
+    "Closed QA": {
+      "n": 25,
+      "fast_acceptable_pct": 96.0,
+      "heavy_better_pct": 8.0
+    },
+    "Brainstorm": {
+      "n": 19,
+      "fast_acceptable_pct": 78.95,
+      "heavy_better_pct": 31.58
+    },
+    "Generation": {
+      "n": 14,
+      "fast_acceptable_pct": 85.71,
+      "heavy_better_pct": 21.43
+    },
+    "Coding": {
+      "n": 21,
+      "fast_acceptable_pct": 90.48,
+      "heavy_better_pct": 14.29
+    }
+  },
+  "spend_usd": {
+    "heavy_counterfactuals": 0.810945,
+    "judge_calls": 0.356177,
+    "total": 1.167122
+  },
+  "judge_diagnostics": {
+    "malformed_first_attempt": 0,
+    "malformed_after_retry": 0,
+    "errors": 0
+  },
+  "heavy_diagnostics": {
+    "errors": 0
+  },
+  "pricing_per_1m_usd": {
+    "heavy_in": 3.0,
+    "heavy_out": 15.0,
+    "judge_in": 1.25,
+    "judge_out": 10.0
+  }
+}
